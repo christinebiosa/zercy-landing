@@ -61,7 +61,7 @@ Haz la cuenta honesta. Un paquete de WiFi con streaming por 19 dólares en un vu
 
 La alternativa no cuesta nada más que diez minutos de preparación. Descarga tus películas y series sin conexión en Netflix o Disney+ antes de salir. Guarda tu ruta en Google Maps para usarla sin internet. Pásate unos pódcasts y listas de reproducción al celular. Así vas cubierto en un vuelo largo sin gastar un centavo en WiFi. Qué apps hacen esto mejor lo verás en nuestro repaso de las [mejores apps de viaje 2026](/es/blog/mejores-apps-viaje-2026/).
 
-Una nota de seguridad: el WiFi público del avión no está muy protegido. Si manejas cosas sensibles, piensa en una VPN. Explicamos por qué vale la pena en nuestro artículo sobre [VPN para viajar](/es/blog/vpn-para-viajar-vale-la-pena/).
+Una nota de seguridad: el WiFi público del avión no está muy protegido. Si manejas cosas sensibles, piensa en una [VPN](https://nordvpn.com/). Explicamos por qué vale la pena en nuestro artículo sobre [VPN para viajar](/es/blog/vpn-para-viajar-vale-la-pena/).
 
 ## Cómo planear tu próximo viaje
 

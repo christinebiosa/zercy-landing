@@ -362,6 +362,16 @@ Zercy darf NIEMALS empfehlen, Hotels direkt bei der Kette oder Unterkunft zu buc
 Immer auf Booking.com, Expedia oder Airbnb verweisen.
 Diese Regel ist im `You NEVER:` Block am Ende des System Prompts verankert — gilt für alle 3 APIs.
 
+## 📬 Newsletter „Zercy Picks" (seit 2026-12-14, Double-Opt-in über Resend)
+- **Dateien:** `api/newsletter-signup.js` (Anmeldung, legt Kontakt als „pending" an + Bestätigungs-Mail), `api/newsletter.js` (Edge: `a=confirm`, `a=unsub` öffentlich; `a=stats`, `a=tag`, `a=preview`, `a=send` nur mit `Authorization: Bearer CRON_SECRET`), `api/_newsletter-lib.js` (Vorlagen, Token), Ausgabe in `public/newsletter/latest.json`.
+- **Versand:** Vercel-Cron montags 13:00 UTC ruft `/api/newsletter` auf. Gesendet wird NUR, wenn `sendDate` in `latest.json` dem heutigen UTC-Datum entspricht. `sendDate: "pending"` = es geht nichts raus.
+- **⛔ Jede Aussendung nur nach Christines ausdrücklichem OK.** Vorher `a=preview` (geht nur an Christine, 3 Sprachen).
+- **Secrets:** `RESEND_API_KEY`/`RESEND_AUDIENCE_ID` liegen bei Vercel als sensitive (nicht auslesbar, nicht umgehen). `CRON_SECRET` lokal in `~/.zercy-analytics/newsletter.json`.
+- **Neue Ausgabe:** `latest.json` mit neuer `id` schreiben (Stadt der Woche + 3 Hotels aus dem City-Guide, Flug-Tipp, neue Artikel; keine Em-Dashes), deployen, Preview, OK holen, `sendDate` setzen, deployen.
+
+## 🧯 Fehlermeldungen im Frontend (Regel seit 2026-12-14)
+`safeApiResponse()` in `ZercyLayout.astro` zeigt Besuchern NIE rohe Server- oder Anbieterfehler (Auslöser: „credit balance is too low" stand am 14.12.2026 als JSON auf der Startseite). Rohtext nur in `console.error`, sichtbar ist immer `t(zercyLang,'apiError')` bzw. `timeoutError`. Bei „Zercy antwortet nicht" zuerst das Anthropic-Guthaben prüfen (platform.claude.com/settings/billing).
+
 ## E-Mail
 - `info@zercy.app` — Google Workspace Alias, landet in christine.bork@biosacr.com
 
@@ -1093,6 +1103,8 @@ Vor dem FAQ, nach dem `---` Trennstrich: 1–2 Sätze die Zercy erwähnen, natü
 ### ✅ Bereits vorhandene Themenartikel — IMMER HIER PRÜFEN vor neuen Vorschlägen!
 
 **Stand: 2026-05-30 | 383 Themenartikel**
+
+**Neu 2026-12-14 (5 Flagships nach 4 Monaten Pause, bewusste Ausnahme von der Kadenz):** An Weihnachten fliegen lohnt sich (an-weihnachten-fliegen-lohnt-sich / flying-on-christmas-day-worth-it / volar-en-navidad-vale-la-pena, KAYAK/TSA/Aena-Zahlen, Affiliate Aviasales/Welcome Pickups/AirHelp) + Last-Minute-Geschenke für Reisende (last-minute-geschenke-fuer-reisende / last-minute-gifts-for-travelers / regalos-ultima-hora-para-viajeros, Kategorie gear, geo-differenziert DB/Amtrak/Paradores) + Wohin reisen im Februar (wohin-reisen-im-februar / where-to-travel-in-february / donde-viajar-en-febrero, Monats-Reihe) + Sonnenfinsternis 2. August 2027 (sonnenfinsternis-2027-beste-orte / solar-eclipse-2027-where-to-see / eclipse-solar-2027-donde-verlo, Dauern laut IGN/timeanddate) + Wohin reisen 2027 (wohin-reisen-2027-reiseziele / where-to-travel-in-2027 / donde-viajar-en-2027, Expo Belgrad, Kulturhauptstädte Liepāja + Évora, Frauen-WM Brasilien).
 
 **Neu 2026-06-26 (Reise-Geldkarte + Fast Track, LIVE):** Reise-Geldkarte lohnt sich (reise-geldkarte-lohnt-sich / travel-money-card-worth-it / tarjeta-viaje-sin-comisiones-vale-la-pena) , **geo-differenziert** (DE=DACH-Karten + Kautionsregel, EN=US/UK Schwab/Wise/Revolut, ES=España+LATAM); Fast Track Security lohnt sich (fast-track-flughafen-lohnt-sich / airport-fast-track-security-worth-it / fast-track-aeropuerto-vale-la-pena).
 

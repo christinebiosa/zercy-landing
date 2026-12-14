@@ -10,7 +10,7 @@ bookingDest: "generic"
 ---
 **Kurze Antwort:** Eine selbst-geführte Audio-Tour lohnt sich, wenn du in deinem Tempo unterwegs sein willst, wenig ausgeben möchtest und mit Fakten per Kopfhörer zufrieden bist. Rechne mit 5 bis 15 Euro statt 20 bis 50 Euro für eine Gruppenführung. Eine echte Führung lohnt sich, wenn du Fragen stellen willst, Zugang zu ausverkauften Bereichen brauchst oder ein Thema wirklich in die Tiefe gehen soll. Für den ersten Rundgang durch eine Stadt gewinnt fast immer die App.
 
-Früher hiessen Audio-Guides klobige Kästen am Museumseingang. Heute läuft alles über dein Handy. Du kaufst eine Tour, lädst sie vorher herunter und startest, wann du willst. Anbieter wie [WeGoTrip](https://wegotrip.com/) verkaufen fertige Routen für Städte und einzelne Sehenswürdigkeiten, oft mit Karte und Offline-Modus. Die Frage ist nur: ersetzt das einen Menschen, der vor dir steht und erzählt?
+Früher hiessen Audio-Guides klobige Kästen am Museumseingang. Heute läuft alles über dein Handy. Du kaufst eine Tour, lädst sie vorher herunter und startest, wann du willst. Anbieter wie [WeGoTrip](https://wegotrip.com/) verkaufen fertige Routen für Städte und einzelne [Sehenswürdigkeiten](https://www.tiqets.com/), oft mit Karte und Offline-Modus. Die Frage ist nur: ersetzt das einen Menschen, der vor dir steht und erzählt?
 
 ## Was ist eine selbst-geführte Audio-Tour?
 

@@ -3,6 +3,21 @@
 // Run via: node scripts/download-photos.mjs
 
 export const slugToTopic = {
+  'an-weihnachten-fliegen-lohnt-sich': 'christmas-day-flights',
+  'flying-on-christmas-day-worth-it': 'christmas-day-flights',
+  'volar-en-navidad-vale-la-pena': 'christmas-day-flights',
+  'last-minute-geschenke-fuer-reisende': 'last-minute-travel-gifts',
+  'last-minute-gifts-for-travelers': 'last-minute-travel-gifts',
+  'regalos-ultima-hora-para-viajeros': 'last-minute-travel-gifts',
+  'wohin-reisen-im-februar': 'february-destinations',
+  'where-to-travel-in-february': 'february-destinations',
+  'donde-viajar-en-febrero': 'february-destinations',
+  'sonnenfinsternis-2027-beste-orte': 'solar-eclipse-2027',
+  'solar-eclipse-2027-where-to-see': 'solar-eclipse-2027',
+  'eclipse-solar-2027-donde-verlo': 'solar-eclipse-2027',
+  'wohin-reisen-2027-reiseziele': 'where-to-travel-2027',
+  'where-to-travel-in-2027': 'where-to-travel-2027',
+  'donde-viajar-en-2027': 'where-to-travel-2027',
   'wohin-reisen-im-oktober': 'october-destinations',
   'where-to-travel-in-october': 'october-destinations',
   'donde-viajar-en-octubre': 'october-destinations',
@@ -2895,6 +2910,11 @@ export const slugToTopic = {
 
 // Topic key -> Unsplash search query (used when downloading)
 export const topicToQuery = {
+  'christmas-day-flights': 'airplane window winter sunrise',
+  'last-minute-travel-gifts': 'christmas gift travel suitcase',
+  'february-destinations': 'tenerife beach winter sun',
+  'solar-eclipse-2027': 'total solar eclipse corona',
+  'where-to-travel-2027': 'evora portugal roman temple',
   'october-destinations': 'autumn mediterranean coast',
   'autumn-family-trips': 'family autumn vacation kids',
   'cruise-booking-timing': 'cruise ship deck ocean',

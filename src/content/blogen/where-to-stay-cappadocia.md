@@ -1,7 +1,7 @@
 ---
 title: "Best Hotels in Cappadocia: Where to Stay in Each Village 2026"
-metaTitle: "Best Hotels Cappadocia: Where to Stay 2026 | Zercy"
-description: "Where to stay in Cappadocia? Göreme for cave hotels and balloons, Üçhisar for panoramic views, Avanos for a slower pace. Hotel picks and prices for each village."
+metaTitle: "Best Hotels in Cappadocia: Cave Stays from €60 | Zercy"
+description: "Cave guesthouses in Cappadocia start at €60 a night, boutique cave hotels run €120 to €220. Göreme for balloons, Üçhisar for views, Avanos for calm: hotel picks for each village."
 pubDate: 2026-05-26
 category: "Where to Stay"
 readingTime: 8

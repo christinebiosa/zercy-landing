@@ -61,7 +61,7 @@ Rechne einmal ehrlich nach. Ein Streaming-WiFi-Paket für 19 US-Dollar auf einem
 
 Die Alternative kostet nichts außer zehn Minuten Vorbereitung. Lade deine Filme und Serien vorher bei Netflix oder Disney+ offline herunter. Speicher deine Route in Google Maps für den Offline-Zugriff. Zieh dir ein paar Podcasts und Playlists auf das Handy. Damit bist du auf einem Langstreckenflug komplett versorgt, ohne einen Cent für WiFi auszugeben. Welche Apps das am besten können, steht in unserem Überblick zu den [besten Travel-Apps 2026](/blog/beste-travel-apps-2026/).
 
-Ein Hinweis zur Sicherheit: Öffentliches Flugzeug-WLAN ist nicht besonders geschützt. Wer sensible Dinge erledigt, sollte über ein VPN nachdenken. Warum sich das auf Reisen lohnt, erklären wir im Beitrag [VPN auf Reisen](/blog/vpn-auf-reisen-lohnt-sich/).
+Ein Hinweis zur Sicherheit: Öffentliches Flugzeug-WLAN ist nicht besonders geschützt. Wer sensible Dinge erledigt, sollte über ein [VPN](https://nordvpn.com/) nachdenken. Warum sich das auf Reisen lohnt, erklären wir im Beitrag [VPN auf Reisen](/blog/vpn-auf-reisen-lohnt-sich/).
 
 ## So planst du deine nächste Reise
 

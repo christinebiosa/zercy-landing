@@ -11,7 +11,8 @@ LOCK_FILE="$REPORT_DIR/.weekly-report-last-run"
 MIN_DAYS_BETWEEN_RUNS=5
 DATE=$(date +%Y-%m-%d)
 LOG="$REPORT_DIR/webmaster.log"
-NODE=$(which node)
+NODE=$(which node 2>/dev/null)
+[[ -x "$NODE" ]] || NODE=/opt/homebrew/bin/node   # LaunchAgent hat kein Homebrew im PATH (Fix 26.10.2026)
 
 mkdir -p "$REPORT_DIR"
 

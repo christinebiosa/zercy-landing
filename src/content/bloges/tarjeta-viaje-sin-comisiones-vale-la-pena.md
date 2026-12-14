@@ -32,7 +32,7 @@ Importante: la disponibilidad varía según tu país. En España, N26, Revolut y
 
 ## ¿Crédito o débito? La pregunta clave para las fianzas
 
-Aquí es donde muchos viajeros tropiezan. Para la fianza de un coche de alquiler y de muchos hoteles suele pedirse una tarjeta de CRÉDITO real. Las tarjetas de débito, incluidas las de Wise o N26, a veces NO se aceptan para bloquear una fianza.
+Aquí es donde muchos viajeros tropiezan. Para la fianza de un [coche de alquiler](https://www.economybookings.com/) y de muchos hoteles suele pedirse una tarjeta de CRÉDITO real. Las tarjetas de débito, incluidas las de Wise o N26, a veces NO se aceptan para bloquear una fianza.
 
 El motivo es sencillo: la empresa quiere bloquear un importe, no cobrarlo. Eso solo funciona bien con una tarjeta de crédito que tenga límite. Si llegas al mostrador del coche de alquiler solo con débito, en el peor caso te quedas sin vehículo. Antes de reservar, repasa nuestros [consejos para manejar el dinero en el extranjero](/es/blog/dinero-en-el-extranjero-consejos/).
 

@@ -1,0 +1,169 @@
+{
+ "id": "2026-12-1",
+ "sendDate": "pending",
+ "de": {
+  "subject": "Funchal im Winter, günstige Feiertagsflüge und die Sonnenfinsternis 2027",
+  "preheader": "18 bis 24 Grad auf Madeira, drei Hotel-Tipps und fünf neue Artikel.",
+  "city": {
+   "name": "Funchal, Madeira",
+   "image": "https://www.zercy.app/img/blog/funchal.jpg",
+   "url": "https://www.zercy.app/blog/wo-uebernachten-funchal/",
+   "blurb": "Während es zu Hause grau ist, hat Funchal 18 bis 24 Grad. Die Altstadt Zona Velha liegt direkt am Hafen: bemalte Türen, Fischrestaurants und der Mercado dos Lavradores um die Ecke. Wichtig zu wissen: November bis März ist auf Madeira Hochsaison, früh buchen lohnt sich."
+  },
+  "hotels": [
+   {
+    "name": "The Vine Hotel",
+    "tag": "Design-Hotel mit Dachpool",
+    "note": "Liegt über der Stadt, zum Hafen läufst du trotzdem zu Fuß."
+   },
+   {
+    "name": "Castanheiro Boutique Hotel",
+    "tag": "Altbau mitten im Zentrum",
+    "note": "Gute Wahl, wenn du abends alles zu Fuß erreichen willst."
+   },
+   {
+    "name": "Quinta da Casa Branca",
+    "tag": "Stadthotel mit Garten",
+    "note": "Ruhiger als die Altstadt. Boutique-Häuser kosten in Funchal 180 bis 300 Euro pro Nacht."
+   }
+  ],
+  "flightTip": "Wer an Heiligabend oder am 25. Dezember fliegt, findet leerere Flughäfen und oft niedrigere Preise. In Spanien gab es am 25.12.2025 über ein Drittel weniger Flüge als am Spitzentag. Der Haken: weniger Verbindungen und weniger Ausweichmöglichkeiten, wenn ein Flug ausfällt.",
+  "posts": [
+   {
+    "title": "An Weihnachten fliegen: Lohnt sich das?",
+    "url": "https://www.zercy.app/blog/an-weihnachten-fliegen-lohnt-sich/",
+    "teaser": "Was der Flug an Heiligabend, am 25.12. oder an Neujahr wirklich spart."
+   },
+   {
+    "title": "Last-Minute-Geschenke für Reisende",
+    "url": "https://www.zercy.app/blog/last-minute-geschenke-fuer-reisende/",
+    "teaser": "9 digitale Ideen, die sofort per E-Mail kommen, und 6 aus dem Laden."
+   },
+   {
+    "title": "Sonnenfinsternis 2027: die besten Orte",
+    "url": "https://www.zercy.app/blog/sonnenfinsternis-2027-beste-orte/",
+    "teaser": "Von Cádiz bis Luxor, mit Dauer pro Ort und Buchungsfristen."
+   },
+   {
+    "title": "Wohin reisen 2027?",
+    "url": "https://www.zercy.app/blog/wohin-reisen-2027-reiseziele/",
+    "teaser": "Zehn Ziele, die 2027 einen echten Anlass haben."
+   },
+   {
+    "title": "Wohin reisen im Februar?",
+    "url": "https://www.zercy.app/blog/wohin-reisen-im-februar/",
+    "teaser": "Sonne, Schnee oder Karneval: die besten Ziele nach Reisetyp."
+   }
+  ]
+ },
+ "en": {
+  "subject": "Funchal in winter, cheaper holiday flights and the 2027 solar eclipse",
+  "preheader": "64 to 75°F in Madeira, three hotel picks and five new articles.",
+  "city": {
+   "name": "Funchal, Madeira",
+   "image": "https://www.zercy.app/img/blog/funchal.jpg",
+   "url": "https://www.zercy.app/en/blog/where-to-stay-funchal/",
+   "blurb": "While it is grey at home, Funchal sits at 18 to 24°C (64 to 75°F). The old town, Zona Velha, is right by the harbour: painted doors, fish restaurants and the Mercado dos Lavradores around the corner. Good to know: November to March is high season in Madeira, so book early."
+  },
+  "hotels": [
+   {
+    "name": "The Vine Hotel",
+    "tag": "Design hotel with a rooftop pool",
+    "note": "Set above the city, yet still a walk from the harbour."
+   },
+   {
+    "name": "Castanheiro Boutique Hotel",
+    "tag": "Historic building in the centre",
+    "note": "A good pick if you want to walk everywhere in the evening."
+   },
+   {
+    "name": "Quinta da Casa Branca",
+    "tag": "City hotel with a garden",
+    "note": "Quieter than the old town. Boutique stays in Funchal run 180 to 300 euros a night."
+   }
+  ],
+  "flightTip": "Fly on Christmas Eve or Christmas Day and you get emptier airports and often lower fares. TSA screened about 29% fewer passengers on December 25, 2025 than on the busiest day of the season. The catch: fewer flights and fewer alternatives if yours is cancelled.",
+  "posts": [
+   {
+    "title": "Is Flying on Christmas Day Worth It?",
+    "url": "https://www.zercy.app/en/blog/flying-on-christmas-day-worth-it/",
+    "teaser": "What flying on December 24, 25, 31 or January 1 really saves."
+   },
+   {
+    "title": "Last-Minute Gifts for Travelers",
+    "url": "https://www.zercy.app/en/blog/last-minute-gifts-for-travelers/",
+    "teaser": "9 digital ideas that arrive by email and 6 you can still buy in a store."
+   },
+   {
+    "title": "Solar Eclipse 2027: Where to See It",
+    "url": "https://www.zercy.app/en/blog/solar-eclipse-2027-where-to-see/",
+    "teaser": "From Cádiz to Luxor, with totality times and booking deadlines."
+   },
+   {
+    "title": "Where to Travel in 2027",
+    "url": "https://www.zercy.app/en/blog/where-to-travel-in-2027/",
+    "teaser": "Ten destinations that have a real reason this year."
+   },
+   {
+    "title": "Where to Travel in February?",
+    "url": "https://www.zercy.app/en/blog/where-to-travel-in-february/",
+    "teaser": "Sun, snow or carnival: the best picks by travel style."
+   }
+  ]
+ },
+ "es": {
+  "subject": "Funchal en invierno, vuelos más baratos en fiestas y el eclipse de 2027",
+  "preheader": "De 18 a 24 grados en Madeira, tres hoteles y cinco artículos nuevos.",
+  "city": {
+   "name": "Funchal, Madeira",
+   "image": "https://www.zercy.app/img/blog/funchal.jpg",
+   "url": "https://www.zercy.app/es/blog/donde-alojarse-funchal/",
+   "blurb": "Mientras en casa hace frío, Funchal tiene entre 18 y 24 grados. El casco antiguo, la Zona Velha, está junto al puerto: puertas pintadas, restaurantes de pescado y el Mercado dos Lavradores a la vuelta. Un dato útil: de noviembre a marzo es temporada alta en Madeira, así que conviene reservar pronto."
+  },
+  "hotels": [
+   {
+    "name": "The Vine Hotel",
+    "tag": "Hotel de diseño con piscina en la azotea",
+    "note": "Está sobre la ciudad y aun así llegas caminando al puerto."
+   },
+   {
+    "name": "Castanheiro Boutique Hotel",
+    "tag": "Edificio histórico en pleno centro",
+    "note": "Buena opción si quieres moverte a pie por la noche."
+   },
+   {
+    "name": "Quinta da Casa Branca",
+    "tag": "Hotel urbano con jardín",
+    "note": "Más tranquilo que el casco antiguo. Los hoteles boutique en Funchal cuestan de 180 a 300 euros por noche."
+   }
+  ],
+  "flightTip": "Si vuelas en Nochebuena o el 25 de diciembre, encuentras aeropuertos más vacíos y a menudo mejores precios. En España hubo el 25 de diciembre de 2025 más de un tercio menos de vuelos que en el día punta. La contra: menos frecuencias y menos alternativas si cancelan tu vuelo.",
+  "posts": [
+   {
+    "title": "¿Vale la pena volar en Navidad?",
+    "url": "https://www.zercy.app/es/blog/volar-en-navidad-vale-la-pena/",
+    "teaser": "Lo que de verdad ahorras al volar en Nochebuena, Navidad o Año Nuevo."
+   },
+   {
+    "title": "Regalos de última hora para viajeros",
+    "url": "https://www.zercy.app/es/blog/regalos-ultima-hora-para-viajeros/",
+    "teaser": "9 ideas digitales que llegan por correo y 6 que aún encuentras en tienda."
+   },
+   {
+    "title": "Eclipse solar 2027: dónde verlo",
+    "url": "https://www.zercy.app/es/blog/eclipse-solar-2027-donde-verlo/",
+    "teaser": "De Cádiz a Luxor, con la duración en cada lugar y cuándo reservar."
+   },
+   {
+    "title": "¿Dónde viajar en 2027?",
+    "url": "https://www.zercy.app/es/blog/donde-viajar-en-2027/",
+    "teaser": "Destinos que este año sí tienen un motivo."
+   },
+   {
+    "title": "¿Dónde viajar en febrero?",
+    "url": "https://www.zercy.app/es/blog/donde-viajar-en-febrero/",
+    "teaser": "Sol, nieve o carnaval: los mejores destinos según tu estilo."
+   }
+  ]
+ }
+}

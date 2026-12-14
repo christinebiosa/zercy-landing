@@ -34,7 +34,7 @@ For everyday purchases, a no-FX travel credit card is your friend: rewards on sp
 
 This is where a lot of travelers get it wrong. The smartest setup is not one card, it's two.
 
-Use a no-foreign-transaction-fee travel credit card for purchases. It earns rewards, it covers rental car and hotel deposits (which almost always require a credit card, not debit), and it often bundles trip insurance. Then carry a fee-friendly debit card, Schwab or Wise, for pulling local cash from ATMs without bleeding fees.
+Use a no-foreign-transaction-fee travel credit card for purchases. It earns rewards, it covers [rental car](https://www.economybookings.com/) and hotel deposits (which almost always require a credit card, not debit), and it often bundles trip insurance. Then carry a fee-friendly debit card, Schwab or Wise, for pulling local cash from ATMs without bleeding fees.
 
 Carrying both also protects you. If one card is lost, frozen by your bank's fraud system, or eaten by an ATM, you're not stranded. Before you book the car, run through our [rental car checklist](/en/blog/rental-car-checklist/) so the deposit card situation doesn't catch you out at the counter.
 

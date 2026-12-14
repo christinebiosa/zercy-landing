@@ -61,7 +61,7 @@ Do the honest math. A streaming WiFi pass for 19 US dollars on one flight sounds
 
 The alternative costs nothing but ten minutes of prep. Download your films and series offline on Netflix or Disney+ before you leave. Save your route in Google Maps for offline use. Pull a few podcasts and playlists onto your phone. That keeps you covered on a long-haul flight without spending a cent on WiFi. Which apps do this best is covered in our roundup of the [best travel apps 2026](/en/blog/best-travel-apps-2026/).
 
-One security note: public airplane WiFi is not well protected. If you handle anything sensitive, consider a VPN. We explain why it is worth it in our piece on [VPN for travel](/en/blog/vpn-for-travel-worth-it/).
+One security note: public airplane WiFi is not well protected. If you handle anything sensitive, consider a [VPN](https://nordvpn.com/). We explain why it is worth it in our piece on [VPN for travel](/en/blog/vpn-for-travel-worth-it/).
 
 ## Planning your next trip
 

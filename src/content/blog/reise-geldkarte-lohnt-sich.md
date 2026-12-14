@@ -32,7 +32,7 @@ Debit- und Neobank-Karten fürs Bezahlen und Abheben zum echten Kurs: [Wise](htt
 
 ## Debit oder echte Kreditkarte? Die DACH-Schlüsselfrage
 
-Das ist der Punkt, an dem viele Reisende aus dem DACH-Raum auf die Nase fallen. Für die Kaution bei Mietwagen und vielen Hotels wird fast immer eine ECHTE Kreditkarte verlangt. Debitkarten, auch die von Wise oder N26, werden hier oft NICHT akzeptiert.
+Das ist der Punkt, an dem viele Reisende aus dem DACH-Raum auf die Nase fallen. Für die Kaution bei [Mietwagen](https://www.economybookings.com/) und vielen Hotels wird fast immer eine ECHTE Kreditkarte verlangt. Debitkarten, auch die von Wise oder N26, werden hier oft NICHT akzeptiert.
 
 Der Grund: Die Autovermietung will einen Betrag blockieren, nicht abbuchen. Das geht nur mit einer echten Kreditkarte, die ein Kreditlimit hat. Wer am Mietwagenschalter in Faro nur mit Debitkarte ankommt, steht im schlimmsten Fall ohne Auto da. Mehr dazu in unserem [Mietwagen-Check vor der Abholung](/blog/mietwagen-check/).
 

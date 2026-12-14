@@ -8,40 +8,40 @@ const copy = {
   de: {
     teaser: 'Eine Stadt, die du noch nicht kennst...',
     headline: 'Jede Woche eine Stadt, die du noch nicht auf dem Radar hast.',
-    sub: '3 Hotels, 1 Flug-Tipp — direkt ins Postfach. Kein Spam.',
+    sub: '3 Hotels, 1 Flug-Tipp, direkt ins Postfach. Kein Spam.',
     placeholder: 'Deine E-Mail-Adresse',
     btn: 'Abonnieren',
     back: 'Doch lieber nicht',
     gdpr: 'Ich möchte den wöchentlichen Zercy-Newsletter erhalten.',
     privacy: 'Datenschutz',
     privacyHref: '/privacy',
-    success: 'Willkommen! Schau gleich in dein Postfach.',
+    success: 'Fast geschafft: Bitte bestätige den Link in der E-Mail, die wir dir gerade geschickt haben.',
     error: 'Etwas ist schiefgelaufen. Bitte erneut versuchen.',
   },
   en: {
     teaser: "A city you haven't thought of yet...",
     headline: "Every week: one city you haven't thought of yet.",
-    sub: '3 hotels, 1 flight tip — straight to your inbox. No spam.',
+    sub: '3 hotels, 1 flight tip, straight to your inbox. No spam.',
     placeholder: 'Your email address',
     btn: 'Subscribe',
     back: 'Maybe not',
     gdpr: "I'd like to receive the weekly Zercy newsletter.",
     privacy: 'Privacy Policy',
     privacyHref: '/privacy',
-    success: 'Welcome! Check your inbox.',
+    success: 'Almost there: please confirm the link in the email we just sent you.',
     error: 'Something went wrong. Please try again.',
   },
   es: {
     teaser: 'Una ciudad que todavía no tienes en el radar...',
     headline: 'Cada semana: una ciudad que todavía no tienes en el radar.',
-    sub: '3 hoteles, 1 consejo de vuelo — directo a tu correo. Sin spam.',
+    sub: '3 hoteles, 1 consejo de vuelo, directo a tu correo. Sin spam.',
     placeholder: 'Tu correo electrónico',
     btn: 'Suscribirme',
     back: 'Mejor no',
     gdpr: 'Quiero recibir el boletín semanal de Zercy.',
     privacy: 'Política de privacidad',
     privacyHref: '/privacy',
-    success: '¡Bienvenido! Revisa tu bandeja de entrada.',
+    success: 'Ya casi está: confirma el enlace del correo que te acabamos de enviar.',
     error: 'Algo salió mal. Inténtalo de nuevo.',
   },
 };
@@ -279,9 +279,9 @@ const uid = `nl-${Math.random().toString(36).slice(2, 7)}`;
           form.hidden = true;
           back.hidden = true;
           const msgs = {
-            de: 'Willkommen! Schau gleich in dein Postfach.',
-            en: 'Welcome! Check your inbox.',
-            es: '¡Bienvenido! Revisa tu bandeja de entrada.',
+            de: 'Fast geschafft: Bitte bestätige den Link in der E-Mail, die wir dir gerade geschickt haben.',
+            en: 'Almost there: please confirm the link in the email we just sent you.',
+            es: 'Ya casi está: confirma el enlace del correo que te acabamos de enviar.',
           };
           successEl.textContent = msgs[lang] || msgs.de;
           successEl.hidden = false;

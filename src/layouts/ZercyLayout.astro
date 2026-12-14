@@ -452,7 +452,7 @@ const fl = FOOTER_LABELS[lang] || FOOTER_LABELS.en;
         btn.disabled = true;
         errorEl.hidden = true;
         const email = form.querySelector('input[name="email"]').value.trim();
-        const msgs = { de: 'Willkommen!', en: 'Welcome!', es: '¡Bienvenido!', fr: 'Bienvenue !', nl: 'Welkom!', it: 'Benvenuto!', pt: 'Bem-vindo!' };
+        const msgs = { de: 'Fast geschafft: Bitte bestätige den Link in der E-Mail.', en: 'Almost there: please confirm the link in the email.', es: 'Ya casi está: confirma el enlace del correo.', fr: 'Presque fini : confirme le lien dans l’e-mail.', nl: 'Bijna klaar: bevestig de link in de e-mail.', it: 'Ci siamo quasi: conferma il link nell’e-mail.', pt: 'Quase lá: confirma o link no e-mail.' };
         const errMsgs = { de: 'Fehler. Bitte erneut versuchen.', en: 'Something went wrong. Please try again.', es: 'Algo salió mal.', fr: 'Une erreur est survenue.', nl: 'Er ging iets mis.', it: 'Qualcosa è andato storto.', pt: 'Algo correu mal.' };
         try {
           const res = await fetch('/api/newsletter-signup', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ email, lang }) });
@@ -1607,7 +1607,11 @@ async function safeApiResponse(res) {
     err.isTimeout = isTimeout;
     throw err;
   }
-  if (!res.ok) throw new Error(data.error || data.message || t(zercyLang, 'apiError'));
+  // Rohe Server-/Anbieter-Fehler (z.B. "credit balance is too low") NIE dem Besucher zeigen: nur in die Konsole, sichtbar ist die lokalisierte Meldung.
+  if (!res.ok) {
+    console.error('Zercy API error', res.status, data.error || data.message || '');
+    throw new Error(t(zercyLang, 'apiError'));
+  }
   return data;
 }
 

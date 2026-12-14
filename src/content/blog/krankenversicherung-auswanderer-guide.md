@@ -66,7 +66,7 @@ Faustregel: Je fester dein Wohnsitz, desto lokaler die Lösung. Je mobiler dein 
 
 ---
 
-Wenn die Versicherung steht, beginnt der schöne Teil: Scouting-Trip planen, Flüge vergleichen, erste Unterkunft sichern. Mit Zercy prüfst du Optionen mit Live-Preisen und legst die besten in dein [Zercy Logbook](https://www.zercy.app/logbook), damit beim Umzug alles an einem Ort liegt.
+Wenn die Versicherung steht, beginnt der schöne Teil: Scouting-Trip planen, [Flüge vergleichen](https://www.aviasales.com/), erste Unterkunft sichern. Mit Zercy prüfst du Optionen mit Live-Preisen und legst die besten in dein [Zercy Logbook](https://www.zercy.app/logbook), damit beim Umzug alles an einem Ort liegt.
 
 ## Häufige Fragen
 

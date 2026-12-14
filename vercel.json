@@ -10,7 +10,8 @@
     "api/hotel-prices.js": { "maxDuration": 30 }
   },
   "crons": [
-    { "path": "/api/cron-keepalive", "schedule": "0 4 * * *" }
+    { "path": "/api/cron-keepalive", "schedule": "0 4 * * *" },
+    { "path": "/api/newsletter", "schedule": "0 13 * * 1" }
   ],
   "redirects": [
     { "source": "/blog/:slug", "has": [{ "type": "host", "value": "zercy.app" }], "destination": "https://www.zercy.app/blog/:slug/", "permanent": true },

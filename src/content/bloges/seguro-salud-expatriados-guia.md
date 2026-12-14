@@ -66,7 +66,7 @@ Regla práctica: cuanto más fijo tu domicilio, más local tu seguro. Cuanto má
 
 ---
 
-Con el seguro resuelto empieza la parte buena: planear el viaje de exploración, comparar vuelos y asegurar el primer alojamiento. Con Zercy revisas opciones con precios en vivo y guardas las mejores en tu [Zercy Logbook](https://www.zercy.app/logbook), para que todo lo de la mudanza viva en un solo lugar.
+Con el seguro resuelto empieza la parte buena: planear el viaje de exploración, [comparar vuelos](https://www.aviasales.com/) y asegurar el primer alojamiento. Con Zercy revisas opciones con precios en vivo y guardas las mejores en tu [Zercy Logbook](https://www.zercy.app/logbook), para que todo lo de la mudanza viva en un solo lugar.
 
 ## Preguntas frecuentes
 

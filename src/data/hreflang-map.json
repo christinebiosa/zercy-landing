@@ -549,6 +549,21 @@
     "en": "https://www.zercy.app/en/blog/amsterdam-vs-brussels/",
     "es": "https://www.zercy.app/es/blog/amsterdam-vs-bruselas/"
   },
+  "an-weihnachten-fliegen-lohnt-sich": {
+    "de": "https://www.zercy.app/blog/an-weihnachten-fliegen-lohnt-sich/",
+    "en": "https://www.zercy.app/en/blog/flying-on-christmas-day-worth-it/",
+    "es": "https://www.zercy.app/es/blog/volar-en-navidad-vale-la-pena/"
+  },
+  "flying-on-christmas-day-worth-it": {
+    "de": "https://www.zercy.app/blog/an-weihnachten-fliegen-lohnt-sich/",
+    "en": "https://www.zercy.app/en/blog/flying-on-christmas-day-worth-it/",
+    "es": "https://www.zercy.app/es/blog/volar-en-navidad-vale-la-pena/"
+  },
+  "volar-en-navidad-vale-la-pena": {
+    "de": "https://www.zercy.app/blog/an-weihnachten-fliegen-lohnt-sich/",
+    "en": "https://www.zercy.app/en/blog/flying-on-christmas-day-worth-it/",
+    "es": "https://www.zercy.app/es/blog/volar-en-navidad-vale-la-pena/"
+  },
   "antalya-region-reiseziele": {
     "de": "https://www.zercy.app/blog/antalya-region-reiseziele/",
     "en": "https://www.zercy.app/en/blog/antalya-region-destinations/",
@@ -5209,6 +5224,21 @@
     "en": "https://www.zercy.app/en/blog/laos-travel-guide-highlights/",
     "es": "https://www.zercy.app/es/blog/laos-guia-viaje-highlights/"
   },
+  "last-minute-geschenke-fuer-reisende": {
+    "de": "https://www.zercy.app/blog/last-minute-geschenke-fuer-reisende/",
+    "en": "https://www.zercy.app/en/blog/last-minute-gifts-for-travelers/",
+    "es": "https://www.zercy.app/es/blog/regalos-ultima-hora-para-viajeros/"
+  },
+  "last-minute-gifts-for-travelers": {
+    "de": "https://www.zercy.app/blog/last-minute-geschenke-fuer-reisende/",
+    "en": "https://www.zercy.app/en/blog/last-minute-gifts-for-travelers/",
+    "es": "https://www.zercy.app/es/blog/regalos-ultima-hora-para-viajeros/"
+  },
+  "regalos-ultima-hora-para-viajeros": {
+    "de": "https://www.zercy.app/blog/last-minute-geschenke-fuer-reisende/",
+    "en": "https://www.zercy.app/en/blog/last-minute-gifts-for-travelers/",
+    "es": "https://www.zercy.app/es/blog/regalos-ultima-hora-para-viajeros/"
+  },
   "lateinamerika-sicherheit-tipps": {
     "de": "https://www.zercy.app/blog/lateinamerika-sicherheit-tipps/",
     "en": "https://www.zercy.app/en/blog/latin-america-safety-tips/",
@@ -7573,6 +7603,21 @@
     "de": "https://www.zercy.app/blog/solo-reisen-maenner-guide/",
     "en": "https://www.zercy.app/en/blog/solo-travel-men-guide/",
     "es": "https://www.zercy.app/es/blog/viaje-solo-hombres-guia/"
+  },
+  "sonnenfinsternis-2027-beste-orte": {
+    "de": "https://www.zercy.app/blog/sonnenfinsternis-2027-beste-orte/",
+    "en": "https://www.zercy.app/en/blog/solar-eclipse-2027-where-to-see/",
+    "es": "https://www.zercy.app/es/blog/eclipse-solar-2027-donde-verlo/"
+  },
+  "solar-eclipse-2027-where-to-see": {
+    "de": "https://www.zercy.app/blog/sonnenfinsternis-2027-beste-orte/",
+    "en": "https://www.zercy.app/en/blog/solar-eclipse-2027-where-to-see/",
+    "es": "https://www.zercy.app/es/blog/eclipse-solar-2027-donde-verlo/"
+  },
+  "eclipse-solar-2027-donde-verlo": {
+    "de": "https://www.zercy.app/blog/sonnenfinsternis-2027-beste-orte/",
+    "en": "https://www.zercy.app/en/blog/solar-eclipse-2027-where-to-see/",
+    "es": "https://www.zercy.app/es/blog/eclipse-solar-2027-donde-verlo/"
   },
   "spa-thermalstaedte-europa": {
     "de": "https://www.zercy.app/blog/spa-thermalstaedte-europa/",
@@ -12613,6 +12658,36 @@
     "de": "https://www.zercy.app/blog/wochenendtrip-europa-beste-ziele/",
     "en": "https://www.zercy.app/en/blog/weekend-getaways-europe-best/",
     "es": "https://www.zercy.app/es/blog/escapadas-fin-semana-europa/"
+  },
+  "wohin-reisen-2027-reiseziele": {
+    "de": "https://www.zercy.app/blog/wohin-reisen-2027-reiseziele/",
+    "en": "https://www.zercy.app/en/blog/where-to-travel-in-2027/",
+    "es": "https://www.zercy.app/es/blog/donde-viajar-en-2027/"
+  },
+  "where-to-travel-in-2027": {
+    "de": "https://www.zercy.app/blog/wohin-reisen-2027-reiseziele/",
+    "en": "https://www.zercy.app/en/blog/where-to-travel-in-2027/",
+    "es": "https://www.zercy.app/es/blog/donde-viajar-en-2027/"
+  },
+  "donde-viajar-en-2027": {
+    "de": "https://www.zercy.app/blog/wohin-reisen-2027-reiseziele/",
+    "en": "https://www.zercy.app/en/blog/where-to-travel-in-2027/",
+    "es": "https://www.zercy.app/es/blog/donde-viajar-en-2027/"
+  },
+  "wohin-reisen-im-februar": {
+    "de": "https://www.zercy.app/blog/wohin-reisen-im-februar/",
+    "en": "https://www.zercy.app/en/blog/where-to-travel-in-february/",
+    "es": "https://www.zercy.app/es/blog/donde-viajar-en-febrero/"
+  },
+  "where-to-travel-in-february": {
+    "de": "https://www.zercy.app/blog/wohin-reisen-im-februar/",
+    "en": "https://www.zercy.app/en/blog/where-to-travel-in-february/",
+    "es": "https://www.zercy.app/es/blog/donde-viajar-en-febrero/"
+  },
+  "donde-viajar-en-febrero": {
+    "de": "https://www.zercy.app/blog/wohin-reisen-im-februar/",
+    "en": "https://www.zercy.app/en/blog/where-to-travel-in-february/",
+    "es": "https://www.zercy.app/es/blog/donde-viajar-en-febrero/"
   },
   "wohin-reisen-im-oktober": {
     "de": "https://www.zercy.app/blog/wohin-reisen-im-oktober/",
