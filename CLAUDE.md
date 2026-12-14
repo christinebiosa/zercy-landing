@@ -160,6 +160,14 @@ npx vercel --prod --force --archive=tgz
 git add -A && git commit -m "Beschreibung der Änderung" && git push
 ```
 
+### 🛟 Deploy-Fallback, wenn die Vercel-CLI beim Upload scheitert (seit 2026-12-14)
+Fehler `SSL alert bad record mac` (Node 26 auf dem Mac): NICHT weiter wiederholen. Stattdessen **erst** committen + pushen, **dann** Vercel aus dem GitHub-Stand bauen lassen:
+```bash
+printf '%s' '{"name":"zercy-landing","project":"zercy-landing","target":"production","gitSource":{"type":"github","org":"christinebiosa","repo":"zercy-landing","ref":"main"}}' > /tmp/dep.json
+npx vercel api "/v13/deployments?teamId=team_h5mYVfxCRJymk65j4lcLnmDP&forceNew=1&skipAutoDetectionConfirmation=1" --method POST --input /tmp/dep.json
+```
+Status mit `npx vercel ls` (ca. 2 Minuten). Ein Push allein deployt nichts.
+
 ### 🚦 Qualitäts-Gate vor JEDEM Deploy (PFLICHT, nicht aus dem Gedächtnis prüfen)
 `node scripts/validate-articles.mjs` prüft die heutigen (oder als Argument übergebenen) Artikel deterministisch gegen alle SEO/AEO/Stil-Regeln und gibt **Exit 1** bei jedem Verstoß: metaTitle 45-60, description 160-200, gültige Kategorie, heroImage-Datei existiert, 0 Em-Dashes, keine ASCII-gefoldeten Umlaute (DE), TL;DR-Box als 1. Zeile, ≥3 Frage-H2 (AEO), exakter FAQ-Heading + 4 W-Fragen (FAQPage-Schema!), interne Links mit trailing slash + ≥3, ≥1 externer Autoritäts-Link. **Bei Exit 1: erst fixen, dann erneut laufen lassen, NICHT deployen.** (Hätte den 2-ES-metaTitle-Fehler vom 2026-06-23 geblockt.) Neue Pflicht-Regel? → als Check ins Script aufnehmen, nicht ins Gedächtnis.
 **NIEMALS** nur Vercel deployen ohne Git-Push. GitHub MUSS immer synchron sein mit dem was live ist. Nicht fragen ob gepusht werden soll — einfach machen. Das ist Teil des Deployments.
