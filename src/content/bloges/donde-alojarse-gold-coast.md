@@ -77,7 +77,7 @@ Para Gold Coast, [Booking.com](https://www.booking.com) es ideal para comparar p
 
 ¿Gold Coast como parte de un recorrido por Queensland? Cuéntale a Zercy tu plan. Recibirás recomendaciones de hoteles para Brisbane, Gold Coast y Cairns juntos. Guarda todo en el [Zercy Logbook](https://www.zercy.app/logbook).
 
-## Preguntas Frecuentes
+## Preguntas frecuentes
 
 ### ¿Cómo llego desde el aeropuerto de Gold Coast a Surfers Paradise?
 

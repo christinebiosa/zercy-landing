@@ -90,7 +90,7 @@ Guarda tus opciones de hotel en tu [Zercy Logbook](https://www.zercy.app/logbook
 - [Reservar online o directo](/es/blog/reservar-online-o-directo/)
 - [Booking Genius: ¿vale la pena?](/es/blog/booking-genius-vale-la-pena/)
 
-## FAQ
+## Preguntas frecuentes
 
 ### ¿Cuanto mas cara es la tarifa flexible en promedio?
 El sobreprecio por cancelacion gratis suele ser de 10-20% frente a la tarifa no reembolsable. En temporada alta o cuando hay poca disponibilidad puede subir hasta cerca del 25%. En hoteles muy baratos la diferencia absoluta suele ser tan pequena que la flexibilidad casi siempre compensa.

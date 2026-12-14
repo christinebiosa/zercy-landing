@@ -72,7 +72,7 @@ Wenn du Verbindungen und Unterkuenfte fuer deine Mehrstaedtereise zusammenstells
 
 ---
 
-## Haeufige Fragen
+## Häufige Fragen
 
 ### Wie viele Tage braucht man in Paris?
 Fuer einen ersten echten Eindruck sind vier bis fuenf Tage realistisch. In zwei Tagen siehst du Eiffelturm, Louvre und Montmartre, aber kaum mehr. Wer auch Versailles, das Musee d'Orsay und das Marais-Viertel erleben moechte, sollte mindestens fuenf Tage einplanen.

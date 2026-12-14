@@ -70,7 +70,7 @@ Offizielle Informationen zu Regionen, Bergbahnen und Oeffnungszeiten findest du 
 
 Speichere die Auswahl im [Zercy Logbook](https://www.zercy.app/logbook), damit du beim Buchen alle Optionen zur Hand hast.
 
-## Haeufige Fragen
+## Häufige Fragen
 
 ### Wann ist die beste Zeit fuer eine Wanderung in den Schweizer Alpen?
 Die beste Wanderzeit liegt zwischen Mitte Juli und Ende September. Dann sind Hochalpenwege schneefrei, Bergbahnen in Vollbetrieb und das Wetter am verlasslichsten. Juni kann auf hohen Lagen noch Schneereste haben, Oktober bietet Herbstfarben und weniger Trubel, aber kuerze Tage und moegliche Fruehwinter.

@@ -75,7 +75,7 @@ La reserva directa tiene sentido en el Bulgari o el Mandarin Oriental para posib
 
 Si estás planificando Milán, cuéntale a Zercy tu enfoque: moda, arte, gastronomía o primera visita. Recibirás recomendaciones de hoteles por barrio con enlaces de reserva. Guarda tu selección en el [Zercy Logbook](https://www.zercy.app/logbook) para tenerlo todo a mano cuando reserves.
 
-## Preguntas Frecuentes
+## Preguntas frecuentes
 
 ### ¿Qué barrio es más económico para alojarse en Milán?
 

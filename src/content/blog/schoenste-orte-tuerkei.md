@@ -56,7 +56,7 @@ Speichere die Auswahl im [Zercy Logbook](https://www.zercy.app/logbook), damit d
 - [Beste Reisezeit Tuerkei](/blog/beste-reisezeit-tuerkei/)
 - [Griechenland Inseln Vergleich](/blog/griechenland-inseln-vergleich/)
 
-## Haeufige Fragen
+## Häufige Fragen
 
 ### Welche Reisezeit ist ideal fuer die Tuerkei?
 April-Mai und September-Oktober sind die besten Monate. Weder zu heiss noch zu voll. Kappadokien kann man auch im Winter besuchen, aber Ballonfluege fallen bei schlechtem Wetter aus.

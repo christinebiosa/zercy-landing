@@ -65,7 +65,7 @@ Keep your flights, hotels and plans in one place instead of digging through ten 
 - [Flight delay compensation under EU261 explained](/en/blog/flight-delay-compensation-eu261/)
 - [How to rebook or cancel a flight: the guide](/en/blog/flight-rebooking-guide/)
 
-## FAQ
+## Frequently Asked Questions
 
 ### How far back can I claim flight compensation?
 It depends on the country whose law applies to your flight. The window often runs from two to six years. A flight from last year is almost always still in range. If you are not sure, let a service run a free check. It will tell you instantly whether the claim is still valid.

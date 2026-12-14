@@ -83,7 +83,7 @@ Para Kuala Lumpur, [Booking.com](https://www.booking.com) funciona de forma fiab
 
 Si estás planificando Kuala Lumpur, cuéntale a Zercy tu enfoque: negocios, primera visita, mochilero o viaje gastronómico. Recibirás recomendaciones específicas de hoteles por barrio con enlaces de reserva. Guarda tus favoritos en el [Zercy Logbook](https://www.zercy.app/logbook) para tenerlo todo a mano cuando reserves.
 
-## Preguntas Frecuentes
+## Preguntas frecuentes
 
 ### ¿Qué tan asequible es realmente Kuala Lumpur?
 

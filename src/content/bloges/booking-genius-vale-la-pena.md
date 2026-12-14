@@ -1,7 +1,7 @@
 ---
 title: "¿Vale la pena Booking Genius? Análisis honesto de los 3 niveles"
-metaTitle: "¿Vale la pena Booking Genius? Los 3 niveles | Zercy"
-description: "Booking Genius nivel 1, 2 y 3: ¿qué descuentos obtienes de verdad? Análisis honesto de cuándo merece la pena el programa y cuándo conviene buscar en otra parte."
+metaTitle: "Booking Genius: ¿es gratis y vale la pena? 3 niveles"
+description: "Booking Genius es gratis: el nivel 2 llega con 5 reservas en dos años y da un 15 % de descuento, el nivel 3 con 15 reservas y hasta un 20 %. Qué ahorras de verdad y cuándo mirar en otra parte."
 pubDate: 2026-05-08
 category: "Viaje inteligente"
 readingTime: 6

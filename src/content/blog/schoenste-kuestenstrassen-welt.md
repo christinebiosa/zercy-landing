@@ -53,7 +53,7 @@ Fur eine langere Reise lassen sich mehrere dieser Routen kombinieren, etwa [Cost
 
 Speichere die Auswahl im [Zercy Logbook](https://www.zercy.app/logbook), damit du beim Buchen alle Optionen zur Hand hast.
 
-## Haufige Fragen
+## Häufige Fragen
 
 ### Welche Kustenstrecke gilt als schonste der Welt?
 Der Pacific Coast Highway in Kalifornien und die Amalfikuste in Suditalien werden am haufigsten als die schonsten Kustenfahrten der Welt genannt. Die Great Ocean Road in Australien und der Ring of Kerry in Irland sind ebenfalls Klassiker, die ihren Ruf vollstandig verdienen.

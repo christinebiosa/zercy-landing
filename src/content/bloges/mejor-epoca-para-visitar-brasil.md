@@ -1,7 +1,7 @@
 ---
 title: "Mejor época para visitar Brasil: mes a mes"
-metaTitle: "Mejor época para visitar Brasil: guía 2026 | Zercy"
-description: "Carnaval, playas y Amazonas: la mejor época para visitar Brasil es enorme y varía según la región. Esta guía mes a mes te dice cuándo vivir Río, el nordeste y la selva amazónica."
+metaTitle: "Mejor época para visitar Brasil: mes a mes 2026 | Zercy"
+description: "La mejor época para visitar Brasil depende de la región: Río y las playas, el Amazonas o el Pantanal. Guía mes a mes y la temporada baja en que los hoteles cuestan hasta un 60 % menos que en Carnaval."
 pubDate: 2026-05-31
 category: "Destinos"
 readingTime: 8

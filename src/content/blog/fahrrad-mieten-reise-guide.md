@@ -83,7 +83,7 @@ Du willst deine Mietrad-Touren, Routen und Reisekosten an einem Ort sammeln? Im 
 - [Lohnt sich der Priority Pass?](/blog/priority-pass-lohnt-sich/)
 - [Lohnt sich das Booking Genius Programm?](/blog/booking-genius-programm-lohnt-es-sich/)
 
-## FAQ
+## Häufige Fragen
 
 **Brauche ich einen Führerschein für einen Roller?**
 Das hängt vom Land und vom Hubraum ab. Für kleine Roller reicht oft ein normaler Autoführerschein, für stärkere Modelle brauchst du einen Motorradführerschein. Manche Länder verlangen einen internationalen Führerschein. Klär das vor der Buchung, sonst greift im Schadensfall die Versicherung nicht.

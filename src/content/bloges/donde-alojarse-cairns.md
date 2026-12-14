@@ -79,7 +79,7 @@ Para Cairns, [Booking.com](https://www.booking.com) hace transparente la diferen
 
 ¿Cairns y la Gran Barrera de Coral como parte de un road trip por Australia? Cuéntale a Zercy tu ruta. Recibirás recomendaciones de hoteles coordinadas y las mejores conexiones de vuelo entre Sídney, Melbourne y Cairns. Guarda todo en el [Zercy Logbook](https://www.zercy.app/logbook).
 
-## Preguntas Frecuentes
+## Preguntas frecuentes
 
 ### ¿Cómo llego del aeropuerto de Cairns al centro?
 

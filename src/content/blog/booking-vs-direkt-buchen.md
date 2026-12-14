@@ -1,12 +1,14 @@
 ---
 title: "Booking.com vs Direktbuchung: Wann sich was wirklich lohnt"
-metaTitle: "Booking.com vs Direktbuchung: Was lohnt 2026 | Zercy"
-description: "Booking.com oder direkt beim Hotel buchen? Es gibt klare Regeln wann welche Option besser ist. Wir zeigen dir die ehrlichen Pro und Contras mit konkreten Beispielen."
+metaTitle: "Direktbuchung Hotel oder Booking.com: Was ist günstiger?"
+description: "Hotels zahlen Booking.com 15 bis 20 Prozent Provision, trotzdem ist der Preis meist identisch. Wann die Direktbuchung 10 bis 15 Prozent spart, wann Genius günstiger ist und wo Zusatzkosten lauern."
 pubDate: 2026-05-07
 category: "Clever Reisen"
 readingTime: 7
 heroImage: "/img/blog/hotel-booking.jpg"
 ---
+
+**Kurze Antwort:** Meist kostet das Zimmer auf Booking.com und auf der Hotel-Website gleich viel. Direkt buchen lohnt sich vor allem bei kleinen, unabhängigen Hotels: Per E-Mail oder WhatsApp sind oft 10 bis 15 Prozent Nachlass drin, weil die Provision wegfällt. Booking.com ist besser, wenn du Genius-Rabatt hast, flexibel stornieren willst oder mehrere Hotels vergleichst.
 
 "Buche immer direkt beim Hotel, dann ist es günstiger." Das ist einer der hartnäckigsten Reise-Mythen. Manchmal stimmt es. Oft nicht. Wir haben in 50 echten Hotelbuchungen verglichen wann welche Variante wirklich günstiger ist und wo die versteckten Kosten lauern.
 

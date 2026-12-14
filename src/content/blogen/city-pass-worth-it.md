@@ -81,7 +81,7 @@ Keep your travel plans, tickets, and notes in one place: build a list of your at
 - [Airport hacks for easier travel](/en/blog/airport-hacks/)
 - [Is the Booking Genius program worth it?](/en/blog/booking-genius-program-worth-it/)
 
-## FAQ
+## Frequently Asked Questions
 
 ### How many attractions per day make a city pass worth it?
 As a rule of thumb, three or more paid attractions per day. At two it is close and depends on the individual prices. At one a day, you almost always lose money.

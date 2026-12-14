@@ -67,7 +67,7 @@ Para Essaouira, [Booking.com](https://www.booking.com) funciona bien. Pero para 
 
 ¿Essaouira como parte de un road trip por Marruecos? Cuéntale a Zercy tu plan. Recibirás recomendaciones de hoteles para todas las ciudades de tu ruta y el orden óptimo. Guarda la selección en el [Zercy Logbook](https://www.zercy.app/logbook).
 
-## Preguntas Frecuentes
+## Preguntas frecuentes
 
 ### ¿Cómo llego de Marrakech a Essaouira?
 

@@ -83,7 +83,7 @@ Wenn dein Gepaeck steht, beginnt die eigentliche Reise: Mit Zercy vergleichst du
 - [Reise-Packliste: Was wirklich ins Gepaeck kommt](/blog/reise-packliste-was-wirklich-rein-kommt/)
 - Packwuerfel im Vergleich: Welche lohnen sich?
 
-## Haeufige Fragen
+## Häufige Fragen
 
 ### Was macht einen guten Reiseschirm aus?
 Ein guter Reiseschirm ist leicht (unter 300 g), kompakt (unter 26 cm), vollautomatisch und windstabil. Die Verarbeitung des Gestaenges entscheidet: Fiberglas-Speichen halten mehr aus als reines Metall. Eine Trockentasche ist ein Plus.

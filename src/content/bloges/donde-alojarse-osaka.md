@@ -75,7 +75,7 @@ Para ryokan tradicionales: Jalan.net o Rakuten Travel tienen una selección much
 
 Cuéntale a Zercy tu viaje a Osaka: primera visita, tour gastronómico o base para Kioto y Kobe. Recibirás recomendaciones de hoteles por barrio con precios concretos y enlaces de reserva. Guarda tus favoritos en el [Zercy Logbook](https://www.zercy.app/logbook).
 
-## Preguntas Frecuentes
+## Preguntas frecuentes
 
 ### ¿Qué barrio de Osaka es mejor para una primera visita?
 

@@ -58,7 +58,7 @@ Speichere die Auswahl im [Zercy Logbook](https://www.zercy.app/logbook), damit d
 - [Beste Reisezeit Griechenland](/blog/beste-reisezeit-griechenland/)
 - [Schoenste Straende Europa 2026](/blog/schoenste-straende-europa-2026/)
 
-## Haeufige Fragen
+## Häufige Fragen
 
 ### Welche griechische Insel ist am schoensten fuer Erstbesucher?
 Santorini fuer das Caldera-Erlebnis, Kreta fuer Vielseitigkeit, Naxos fuer eine ruhigere Version der Kykladen. Wer Inselhopping plant, ist mit der Kombination Naxos-Paros-Santorini gut beraten.

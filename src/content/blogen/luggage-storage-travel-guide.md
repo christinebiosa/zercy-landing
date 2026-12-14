@@ -83,7 +83,7 @@ If you plan your route digitally, you spot these gaps in advance. In your Zercy 
 - [Is an airport hotel worth it?](/en/blog/airport-hotel-worth-it/)
 - [Priority Pass: is lounge access worth it?](/en/blog/priority-pass-worth-it/)
 
-## FAQ
+## Frequently Asked Questions
 
 ### Is luggage storage safe?
 Yes. Hotels, station lockers, and app networks like Radical Storage are established, secure solutions. Networks even insure your luggage automatically. The key rule stays the same: keep your valuables with you at all times.

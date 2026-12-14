@@ -77,7 +77,7 @@ Para Christchurch, [Booking.com](https://www.booking.com) hace transparente la d
 
 ¿Christchurch como punto de partida para un road trip por la Isla Sur? Cuéntale a Zercy tu plan. Recibirás recomendaciones de hoteles para Christchurch, Queenstown, Milford Sound y la Costa Oeste de una vez. Guarda todo en el [Zercy Logbook](https://www.zercy.app/logbook).
 
-## Preguntas Frecuentes
+## Preguntas frecuentes
 
 ### ¿A qué distancia está Queenstown de Christchurch?
 

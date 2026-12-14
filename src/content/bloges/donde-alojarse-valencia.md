@@ -75,7 +75,7 @@ Durante las Fallas (marzo): reservar con al menos seis meses de antelación. En 
 
 Si estás planificando Valencia, cuéntale a Zercy tu enfoque: las Fallas, playa, gastronomía o primera visita. Recibirás recomendaciones de hoteles por barrio con enlaces de reserva. Guarda tu selección en el [Zercy Logbook](https://www.zercy.app/logbook).
 
-## Preguntas Frecuentes
+## Preguntas frecuentes
 
 ### ¿A qué distancia está Valencia de Barcelona y Madrid?
 

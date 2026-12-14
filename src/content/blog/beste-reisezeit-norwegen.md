@@ -67,7 +67,7 @@ Interrail durch Skandinavien kombiniert sich gut mit unserem [Interrail Guide 20
 
 Speichere die Auswahl im [Zercy Logbook](https://www.zercy.app/logbook), damit du beim Buchen alle Optionen zur Hand hast.
 
-## Haeufige Fragen
+## Häufige Fragen
 
 ### Wann ist die beste Zeit fuer Nordlichter in Norwegen?
 Die Nordlichter-Saison geht von Ende September bis Maerz. Die besten Monate sind Oktober, Januar und Februar: lange Naechte, statisch mehr klare Haemmel als November-Dezember und hohe KP-Index-Aktivitaet. Tromso ist der beste Ausgangspunkt, mit Guides, die taeglich die Wettervorhersage verfolgen.

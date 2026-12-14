@@ -60,7 +60,7 @@ Ein paar simple Tricks machen den Unterschied:
 
 Speichere die Auswahl im [Zercy Logbook](https://www.zercy.app/logbook), damit du beim Buchen alle Optionen zur Hand hast.
 
-## Haufige Fragen
+## Häufige Fragen
 
 ### Was ist der beruhmteste Sunset-Spot der Welt?
 Oia auf Santorini gilt weltweit als einer der schonsten Sonnenuntergange. Der Blick uber die weissen Kykladen-Hauser ins Meer ist ikonisch. Uluwatu auf Bali und der Grand Canyon South Rim werden ebenfalls regelmasig als Top-3 genannt.

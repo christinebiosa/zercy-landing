@@ -69,7 +69,7 @@ Wenn du mehrere Spa-Staedte miteinander vergleichst und Optionen fuer Unterkuenf
 
 ---
 
-## Haeufige Fragen
+## Häufige Fragen
 
 ### Was kostet ein Tag im Thermalbad in Europa?
 Das haengt stark vom Reiseziel ab. In Budapest zahlst du 18-22 Euro fuer einen halben Tag im Szechenyi. In Bath kosten zwei Stunden in der Thermae Bath Spa 40 Pfund. Baden-Baden liegt mit 20-27 Euro im Mittelfeld. Karlovy Vary ist am guenstigsten: ab 12 Euro.

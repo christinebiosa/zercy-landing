@@ -97,7 +97,7 @@ Johannesburgo requiere más planificación que la mayoría de destinos porque la
 
 ¿Estás planeando Johannesburgo pero no sabes qué barrio encaja con tu viaje? Cuéntale a Zercy lo que buscas: lujo en Sandton o aventura urbana en Maboneng, viaje de negocios o inmersión cultural. Recibirás sugerencias concretas de hoteles con enlaces de reserva. Guarda tu selección en el [Zercy Logbook](https://www.zercy.app/logbook) para tener todas las opciones a mano cuando reserves.
 
-## Preguntas Frecuentes
+## Preguntas frecuentes
 
 ### ¿Qué barrios de Johannesburgo son seguros para turistas?
 

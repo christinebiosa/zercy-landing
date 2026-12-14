@@ -83,7 +83,7 @@ Want to keep your bike tours, routes and travel costs in one place? In the [Zerc
 - [Is the Priority Pass worth it?](/en/blog/priority-pass-worth-it/)
 - [Is the Booking Genius program worth it?](/en/blog/booking-genius-program-worth-it/)
 
-## FAQ
+## Frequently Asked Questions
 
 **Do I need a license to ride a scooter?**
 It depends on the country and the engine size. For small scooters a regular car license is often enough, while stronger models need a motorcycle license. Some countries require an international driving permit. Sort this out before booking, or your insurance will not cover you in a crash.

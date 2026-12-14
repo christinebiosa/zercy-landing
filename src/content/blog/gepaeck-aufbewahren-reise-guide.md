@@ -83,7 +83,7 @@ Planst du deine Route digital, hast du diese Lücken schon im Blick. In deinem Z
 - [Lohnt sich ein Flughafen-Hotel?](/blog/flughafen-hotel-lohnt-sich/)
 - [Priority Pass: lohnt sich der Lounge-Zugang?](/blog/priority-pass-lohnt-sich/)
 
-## FAQ
+## Häufige Fragen
 
 ### Ist Gepäckaufbewahrung sicher?
 Ja. Hotels, Bahnhofs-Schließfächer und App-Netzwerke wie Radical Storage sind etablierte, sichere Lösungen. Netzwerke versichern dein Gepäck sogar automatisch. Wichtig bleibt: Wertsachen behältst du immer bei dir.

@@ -77,7 +77,7 @@ Wenn dein Gepaeck steht, beginnt die eigentliche Reise: Mit Zercy vergleichst du
 - [Reise-Packliste: Was wirklich ins Gepaeck kommt](/blog/reise-packliste-was-wirklich-rein-kommt/)
 - [Nur mit Handgepaeck reisen: So geht's](/blog/nur-handgepaeck/)
 
-## Haeufige Fragen
+## Häufige Fragen
 
 ### Welchen UV-Schutzfaktor braucht eine Strandmuschel mindestens?
 Fuer echten UV-Schutz ist UPF 50+ der Mindeststandard. Das bedeutet, dass 98% der UV-Strahlung gefiltert wird. Strandmuscheln ohne UPF-Angabe bieten keinen garantierten Schutz. Besonders fuer Kinder und Babys ist UPF 50+ absolutes Minimum.

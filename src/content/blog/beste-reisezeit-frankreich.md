@@ -71,7 +71,7 @@ Fluge nach Paris (Charles de Gaulle oder Orly) sind aus fast ganz Europa guensti
 
 Speichere die Auswahl im [Zercy Logbook](https://www.zercy.app/logbook), damit du beim Buchen alle Optionen zur Hand hast.
 
-## Haufige Fragen
+## Häufige Fragen
 
 ### Wann ist die Lavendelbluete in der Provence?
 Der Lavendel in der Provence bluht typischerweise von Mitte Juni bis Ende Juli. Das genaue Timing hangt vom Jahr und der Region ab: das Plateau de Valensole ist oft etwas spater als das Luberon-Tal. Anfang Juli ist statistisch der verlasslichste Zeitpunkt.

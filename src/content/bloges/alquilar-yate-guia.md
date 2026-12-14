@@ -96,7 +96,7 @@ Puedes registrar tus travesías, calas y rutas en el [Zercy Logbook](https://www
 - [¿Vale la pena el programa Booking Genius?](/es/blog/booking-genius-vale-la-pena/)
 - [Trucos de aeropuerto que de verdad ayudan](/es/blog/trucos-aeropuerto/)
 
-## FAQ
+## Preguntas frecuentes
 
 **¿Necesito un título de navegación?**
 Para bareboat sí, en la mayoría de las zonas es obligatorio un título reconocido más algo de experiencia con la radio. Con patrón o en charter por cabina no necesitas ninguno, navega un profesional.

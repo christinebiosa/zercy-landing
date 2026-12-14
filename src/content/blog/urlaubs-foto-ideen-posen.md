@@ -74,7 +74,7 @@ Speichere die Auswahl im [Zercy Logbook](https://www.zercy.app/logbook), damit d
 - [Slow Travel: Was es wirklich bedeutet](/blog/slow-travel-bedeutet-was/)
 - [48 Stunden Rom](/blog/48-stunden-rom/)
 
-## Haeufige Fragen
+## Häufige Fragen
 
 ### Welche Kamera ist am besten fuer Urlaubsfotos?
 Fuer die meisten Reisenden reicht ein modernes Smartphone voellig aus. Ab iPhone 14 Pro, Google Pixel 7 oder Samsung S22 sind die Ergebnisse auf hellem Tageslicht exzellent. Wer mehr will: eine kompakte Systemkamera wie die Sony ZV-E10 (ca. 600-700 Euro) ist leicht und vielseitig. Die Kamera macht weniger Unterschied als das Licht und der Bildausschnitt.

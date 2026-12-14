@@ -73,7 +73,7 @@ Para Dar es Salaam, [Booking.com](https://www.booking.com) funciona bien para la
 
 ¿Dar es Salaam como punto de partida para el safari o Zanzíbar? Cuéntale a Zercy tu plan. Recibirás recomendaciones de hoteles coordinadas para todas las paradas. Guarda tus favoritos en el [Zercy Logbook](https://www.zercy.app/logbook).
 
-## Preguntas Frecuentes
+## Preguntas frecuentes
 
 ### ¿Cómo llego de Dar es Salaam a Zanzíbar?
 

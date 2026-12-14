@@ -66,7 +66,7 @@ Plane deine nächste Reise im [Zercy Logbook](https://www.zercy.app/logbook) und
 - [Airport-Hacks für entspanntes Reisen](/blog/airport-hacks/)
 - [Lohnt sich ein Flughafen-Hotel?](/blog/flughafen-hotel-lohnt-sich/)
 
-## FAQ
+## Häufige Fragen
 
 ### Sind die Gäste bei Priority Pass kostenlos?
 

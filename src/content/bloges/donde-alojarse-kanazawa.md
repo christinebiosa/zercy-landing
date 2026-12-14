@@ -97,7 +97,7 @@ Para Kanazawa, [Booking.com](https://www.booking.com) tiene buena cobertura de h
 
 Si estás planificando Kanazawa, cuéntale a Zercy tu enfoque: atmósfera geisha, Kenroku-en, experiencia en ryokan o tour gastronómico. Recibirás sugerencias de hoteles por barrio con enlaces de reserva. Guarda tu selección en el [Zercy Logbook](https://www.zercy.app/logbook) para tener todas las opciones a mano cuando reserves.
 
-## Preguntas Frecuentes
+## Preguntas frecuentes
 
 ### ¿Cómo se llega de Tokio a Kanazawa?
 

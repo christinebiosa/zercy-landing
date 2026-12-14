@@ -61,7 +61,7 @@ Speichere die Auswahl im [Zercy Logbook](https://www.zercy.app/logbook), damit d
 - [Wo uebernachten in Cancun](/blog/wo-uebernachten-cancun/)
 - [Costa Rica Rundreise Route](/blog/costa-rica-rundreise-route/)
 
-## Haeufige Fragen
+## Häufige Fragen
 
 ### Welche Reiseziele in Mexiko sind am wenigsten touristisch?
 Oaxaca, Bacalar und Guanajuato sind noch weit entfernt von Overtourismus. Holbox waechst, aber hat das Feeling noch. San Cristobal de las Casas in Chiapas ist ebenfalls sehr authentisch.

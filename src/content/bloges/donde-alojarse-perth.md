@@ -77,7 +77,7 @@ Para Perth, [Booking.com](https://www.booking.com) funciona bien para el CBD y N
 
 ¿Perth como inicio o final de un road trip por Australia? Cuéntale a Zercy tu plan. Recibirás recomendaciones de hoteles para todas las paradas australianas y las mejores conexiones de vuelo entre ellas. Guarda todo en el [Zercy Logbook](https://www.zercy.app/logbook).
 
-## Preguntas Frecuentes
+## Preguntas frecuentes
 
 ### ¿A qué distancia está Fremantle de Perth?
 

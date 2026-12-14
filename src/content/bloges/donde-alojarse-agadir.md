@@ -69,7 +69,7 @@ Para Agadir, [Booking.com](https://www.booking.com) hace transparente la distanc
 
 ¿Planeas Marruecos con Agadir y Marrakech combinados? Cuéntale a Zercy tu ruta. Recibirás recomendaciones de hoteles para ambas ciudades y la mejor conexión entre ellas. Guarda tus favoritos en el [Zercy Logbook](https://www.zercy.app/logbook).
 
-## Preguntas Frecuentes
+## Preguntas frecuentes
 
 ### ¿Cómo llego desde el aeropuerto a Agadir?
 

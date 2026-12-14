@@ -93,7 +93,7 @@ Plan your next trip smarter. With the [Zercy Logbook](https://www.zercy.app/logb
 - [Airport hacks: a smoother trip through the terminal](/en/blog/airport-hacks/)
 - [Priority Pass: is lounge access worth it?](/en/blog/priority-pass-worth-it/)
 
-## FAQ
+## Frequently Asked Questions
 
 ### Is a free VPN okay?
 For short, harmless tasks it may do. But many free VPNs are slow, have data caps, and sometimes fund themselves by selling your data. That's exactly what a VPN is supposed to protect you from. For real security on the road, use a reputable paid service.

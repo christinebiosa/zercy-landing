@@ -1,7 +1,7 @@
 ---
 title: "Is Priority Pass Worth It? The Honest Lounge Check 2026"
-metaTitle: "Is Priority Pass Worth It in 2026? Honest Check"
-description: "Priority Pass costs around 99 to 469 USD per year. We do the math on when the lounge membership is actually worth it, and for whom it simply isn't."
+metaTitle: "Is Priority Pass Worth It? Only From 6 Flights a Year"
+description: "Priority Pass costs $99 to $469 a year, plus about $35 per visit on the cheapest plan. It pays off from roughly 6 flights a year, unless your credit card already includes lounge access."
 pubDate: 2026-06-22
 category: "Smart Travel"
 readingTime: 8
@@ -66,16 +66,20 @@ Plan your next trip in the [Zercy Logbook](https://www.zercy.app/logbook) and ke
 - [Airport hacks for stress-free travel](/en/blog/airport-hacks/)
 - [Is an airport hotel worth it?](/en/blog/airport-hotel-worth-it/)
 
-## FAQ
+## Frequently Asked Questions
 
-### Are guests free with Priority Pass?
+### What do guests cost with Priority Pass?
 
-No. Guests cost around 35 USD per person per visit in every tier. Even on the Prestige tier, where you enter unlimited and free, you pay extra for companions. If you often travel as a couple, factor that into the math.
+Guests cost around 35 USD per person per visit in every tier. Even on the Prestige tier, where you enter unlimited and free, you pay extra for companions. If you often travel as a couple, factor that into the math.
 
-### Will Priority Pass always get me into a lounge?
+### Why can a lounge turn Priority Pass members away?
 
-No. Lounges can turn members away when they're full, and not every lounge participates. For important trips, build in a plan B and never rely on the lounge alone.
+Lounges can turn members away when they're full, and not every lounge participates. For important trips, build in a plan B and never rely on the lounge alone.
 
-### Is Priority Pass worth it, or should I just get a credit card?
+### How much does Priority Pass cost per year?
+
+Standard costs around 99 USD per year plus about 35 USD per visit. Standard Plus costs around 329 USD and includes 10 visits, Prestige costs around 469 USD with unlimited visits for the member.
+
+### Which is better: Priority Pass or a credit card with lounge access?
 
 For most people, a travel credit card with included lounge access is the better choice, because you get lounge, insurance and miles in one package. A standalone Priority Pass membership is mainly worth it if you don't have a suitable card or you fly a lot.

@@ -73,7 +73,7 @@ Para Ciudad Ho Chi Minh, [Booking.com](https://www.booking.com) es fiable. Agoda
 
 Si planeas Ciudad Ho Chi Minh, cuéntale a Zercy tu enfoque — cultura, gastronomía, primera visita o viaje con presupuesto — y recibe recomendaciones de hoteles por distrito con enlaces de reserva. Guarda tu selección en el [Zercy Logbook](https://www.zercy.app/logbook).
 
-## Preguntas Frecuentes
+## Preguntas frecuentes
 
 ### ¿Cuáles son las mejores excursiones de un día desde Ciudad Ho Chi Minh?
 

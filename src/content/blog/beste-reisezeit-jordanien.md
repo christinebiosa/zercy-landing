@@ -65,7 +65,7 @@ Fuer Verbindungen zwischen Jordanien, Aegypten und anderen Zielen in der Region 
 
 Speichere die Auswahl im [Zercy Logbook](https://www.zercy.app/logbook), damit du beim Buchen alle Optionen zur Hand hast.
 
-## Haeufige Fragen
+## Häufige Fragen
 
 ### Wann ist die beste Reisezeit fuer Jordanien?
 Die beste Reisezeit fuer Jordanien ist Maerz bis Mai und Oktober bis November. In diesen Monaten sind die Temperaturen in Petra und Wadi Rum angenehm (18-28 Grad), der Regen selten und die touristischen Hochpunkte ohne extreme Hitze geniessbar. Der Sommer (Juni bis August) ist moeglich, aber Temperaturen von 40-45 Grad im Wadi Rum erfordern Anpassungen.

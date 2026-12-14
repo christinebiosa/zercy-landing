@@ -83,7 +83,7 @@ Una e-bike sube ese límite. Con ella aguantas cuestas y rutas más largas sin s
 - [¿Vale la pena el programa Booking Genius?](/es/blog/booking-genius-vale-la-pena/)
 - [Trucos de aeropuerto para viajar sin estrés](/es/blog/trucos-aeropuerto/)
 
-## FAQ
+## Preguntas frecuentes
 
 **¿Necesito carné para una moto?**
 Depende del país y de la cilindrada. Para motos pequeñas suele bastar el carné de coche normal, mientras que los modelos más potentes piden carné de moto. Algunos países exigen un permiso internacional. Aclara esto antes de reservar, o el seguro no te cubrirá en caso de accidente.

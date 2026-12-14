@@ -73,7 +73,7 @@ Para Toronto, [Booking.com](https://www.booking.com) es fiable con más de 700 h
 
 Si planeas Toronto, cuéntale a Zercy tu enfoque — primera visita, excursión al Niágara, TIFF o negocios — y recibe recomendaciones de hoteles por barrio con enlaces de reserva. Guarda tu selección en el [Zercy Logbook](https://www.zercy.app/logbook).
 
-## Preguntas Frecuentes
+## Preguntas frecuentes
 
 ### ¿A qué distancia están las Cataratas del Niágara de Toronto?
 

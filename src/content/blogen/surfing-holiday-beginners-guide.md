@@ -1,7 +1,7 @@
 ---
 title: "Surfing Holiday for Beginners: The Best Places to Learn Worldwide"
-metaTitle: "Surf for Beginners: Best Places to Learn 2026 | Zercy"
-description: "Taghazout, Fuerteventura, Portugal, Bali, Byron Bay, Nosara, Arugam Bay: best surf spots for beginners worldwide. Costs, best season per destination and what to expect from surf school."
+metaTitle: "Best Places to Learn to Surf: 7 Beginner Spots 2026"
+description: "Taghazout, Fuerteventura, Ericeira, Bali, Nosara, Arugam Bay, Byron Bay: the best places to learn to surf. Surf camps from 400 euros a week and lessons in Bali from 25 dollars an hour."
 pubDate: 2026-05-11
 category: "Off the Map"
 readingTime: 7

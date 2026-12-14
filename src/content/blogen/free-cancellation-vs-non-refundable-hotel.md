@@ -90,7 +90,7 @@ Save your hotel options in your [Zercy Logbook](https://www.zercy.app/logbook) s
 - [Booking.com vs direct booking](/en/blog/booking-vs-direct-hotel-booking/)
 - [How to book hotels cheaper](/en/blog/book-hotel-cheaper-tips/)
 
-## FAQ
+## Frequently Asked Questions
 
 ### How much more expensive is the flexible rate on average?
 The premium for free cancellation typically runs 10-20% over the non-refundable rate. In high season or when availability is tight, it can climb to around 25%. At very cheap hotels the absolute difference is often so small that the flexibility almost always pays off.

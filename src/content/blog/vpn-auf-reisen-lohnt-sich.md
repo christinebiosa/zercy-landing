@@ -93,7 +93,7 @@ Plane deine nächste Reise smarter. Mit dem [Zercy Logbook](https://www.zercy.ap
 - [Airport-Hacks: entspannter durch den Flughafen](/blog/airport-hacks/)
 - [Priority Pass: lohnt sich der Lounge-Zugang?](/blog/priority-pass-lohnt-sich/)
 
-## FAQ
+## Häufige Fragen
 
 ### Ist ein Gratis-VPN okay?
 Für kurze, harmlose Aufgaben mag es reichen. Aber viele Gratis-VPNs sind langsam, haben Datenlimits und finanzieren sich teils über den Verkauf deiner Daten. Genau das, wovor ein VPN dich eigentlich schützen soll. Für Sicherheit unterwegs nimm lieber einen seriösen Bezahldienst.

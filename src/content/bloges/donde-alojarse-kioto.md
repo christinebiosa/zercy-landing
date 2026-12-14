@@ -73,7 +73,7 @@ Para Kioto, [Booking.com](https://www.booking.com) funciona bien para hoteles de
 
 Si estás planificando Kioto, cuéntale a Zercy tu enfoque: experiencia en ryokan, visita de templos, sakura o follaje otoñal. Recibirás recomendaciones de hoteles por barrio con enlaces de reserva. Guarda tu selección en el [Zercy Logbook](https://www.zercy.app/logbook).
 
-## Preguntas Frecuentes
+## Preguntas frecuentes
 
 ### ¿Cuál es la diferencia entre un ryokan y un hotel normal?
 

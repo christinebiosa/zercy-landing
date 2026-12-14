@@ -1,12 +1,14 @@
 ---
 title: "Booking.com vs Direct Booking: When Each Actually Pays Off"
-metaTitle: "Booking.com vs Direct Booking: What's Worth It 2026 | Zercy"
-description: "Booking.com or directly with the hotel? There are clear rules when which option is better. We show you the honest pros and cons with concrete examples. Honest comparison with real numbers."
+metaTitle: "Booking.com vs Direct Hotel Booking: Which Is Cheaper?"
+description: "Hotels pay Booking.com 15 to 20 percent commission, yet the price is usually identical. When booking direct saves 10 to 15 percent, when Genius wins, and where the hidden costs sit."
 pubDate: 2026-05-07
 category: "Smart Travel"
 readingTime: 7
 heroImage: "/img/blog/hotel-booking.jpg"
 ---
+
+**Short answer:** In most cases the room costs the same on Booking.com and on the hotel website. Booking direct pays off mainly with small independent hotels: by email or WhatsApp you can often get 10 to 15 percent off because the commission disappears. Booking.com is the better choice if you have a Genius discount, want free cancellation or are comparing several hotels.
 
 "Always book directly with the hotel, then it's cheaper." That's one of the most persistent travel myths. Sometimes it's true. Often not. We compared 50 real hotel bookings to see when which option is actually cheaper and where the hidden costs lurk.
 
@@ -45,7 +47,7 @@ See our [boutique hotels guide](/en/blog/boutique-hotels/) for the boutique vari
 
 In these scenarios there are hardly any arguments for direct booking:
 
-**1. First trip to a new country.** Reviews, neighborhood filter, free cancellation — Booking.com gives security. Top consumer testing organizations rate Booking.com favorably, mainly due to review authenticity (only actual guests can review).
+**1. First trip to a new country.** Reviews, neighborhood filter, free cancellation: Booking.com gives security. Top consumer testing organizations rate Booking.com favorably, mainly due to review authenticity (only actual guests can review).
 
 **2. When you need a neighborhood filter.** When researching: which Manhattan neighborhood to stay in? Which Tokyo neighborhood is family-friendly? Booking.com filters that, hotel websites don't.
 

@@ -73,7 +73,7 @@ Para Taipéi, [Booking.com](https://www.booking.com) es fiable. Los hoteles taiw
 
 Si planeas Taipéi, cuéntale a Zercy tu enfoque — street food, excursiones a la naturaleza, negocios o primera visita — y recibe recomendaciones de hoteles por barrio con enlaces de reserva. Guarda tu selección en el [Zercy Logbook](https://www.zercy.app/logbook).
 
-## Preguntas Frecuentes
+## Preguntas frecuentes
 
 ### ¿Qué mercado nocturno es mejor en Taipéi?
 

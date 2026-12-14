@@ -81,7 +81,7 @@ Start planning your Europe route at [zercy.app](https://www.zercy.app/logbook).
 
 ---
 
-## FAQ
+## Frequently Asked Questions
 
 ### When is the best time to go backpacking in Europe?
 

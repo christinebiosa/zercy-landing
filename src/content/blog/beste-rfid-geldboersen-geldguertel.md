@@ -81,7 +81,7 @@ Wenn dein Gepaeck steht, beginnt die eigentliche Reise: Mit Zercy vergleichst du
 - [Nur mit Handgepaeck reisen: So geht's](/blog/nur-handgepaeck/)
 - [Beste Travel Apps 2026](/blog/beste-travel-apps-2026/)
 
-## Haeufige Fragen
+## Häufige Fragen
 
 ### Was ist RFID-Skimming und wie gefaehrlich ist es wirklich?
 RFID-Skimming bezeichnet das unbefugte Auslesen kontaktloser Karten per Lesegeraet aus kurzer Distanz. Technisch ist es moeglich und belegt, in der Praxis aber seltener als physischer Taschendiebstahl. Das Risiko steigt in dicht gedraengten oeffentlichen Bereichen wie Touristenmassen, Metros oder Maerkten. Ein RFID-Blocker kostet wenig und eliminiert das Risiko vollstaendig.

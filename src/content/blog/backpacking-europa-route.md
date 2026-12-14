@@ -77,7 +77,7 @@ Plane deine Europa-Route jetzt auf [zercy.app](https://www.zercy.app/logbook).
 
 ---
 
-## FAQ
+## Häufige Fragen
 
 ### Wann ist die beste Reisezeit für Backpacking Europa?
 

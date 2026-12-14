@@ -75,7 +75,7 @@ Para Mombasa, [Booking.com](https://www.booking.com) es la opción recomendada e
 
 ¿Planeas Kenia con Mombasa como punto de entrada o salida? Cuéntale a Zercy tu ruta. Recibirás sugerencias de hoteles por barrio más combinaciones de safari. Guarda tus favoritos en el [Zercy Logbook](https://www.zercy.app/logbook).
 
-## Preguntas Frecuentes
+## Preguntas frecuentes
 
 ### ¿Cómo llego desde el aeropuerto de Mombasa a los hoteles de playa?
 

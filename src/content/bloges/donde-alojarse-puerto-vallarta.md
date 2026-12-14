@@ -101,7 +101,7 @@ Puerto Vallarta tiene más opciones de reserva que la mayoría de destinos mexic
 
 ¿No sabes qué barrio encaja con tu viaje? Cuéntale a Zercy lo que buscas: boutique o todo incluido, playa o cultura, económico o lujo. Recibirás sugerencias concretas de hoteles con enlaces de reserva directos. Guarda tu selección en el [Zercy Logbook](https://www.zercy.app/logbook) para tener todas las opciones a mano cuando vayas a reservar.
 
-## Preguntas Frecuentes
+## Preguntas frecuentes
 
 ### ¿Qué barrio de Puerto Vallarta es mejor para quienes visitan por primera vez?
 

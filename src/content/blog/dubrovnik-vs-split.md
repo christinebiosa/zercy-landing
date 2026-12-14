@@ -61,7 +61,7 @@ Beide besuchen? Sehr empfehlenswert. Nimm die Faehre oder den Bus zwischen beide
 
 Speichere die Auswahl im [Zercy Logbook](https://www.zercy.app/logbook), damit du beim Buchen alle Optionen zur Hand hast.
 
-## Haufige Fragen
+## Häufige Fragen
 
 ### Welche Stadt ist besser fur einen ersten Kroatien-Besuch?
 Split ist der bessere Einstieg: es ist erschwinglicher, hat einen eigenen Alltag und ist der perfekte Ausgangspunkt fur Inseln wie Hvar oder Vis. Dubrovnik ist eher ein Erlebnis fur sich, weniger eine Basis fur Kroatien insgesamt.

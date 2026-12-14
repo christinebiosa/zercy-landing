@@ -60,7 +60,7 @@ Lavendel-Fotos klingen einfach. Sind sie aber nicht, weil die Farbe oft als Pink
 
 Speichere die Auswahl im [Zercy Logbook](https://www.zercy.app/logbook), damit du beim Buchen alle Optionen zur Hand hast.
 
-## Haufige Fragen
+## Häufige Fragen
 
 ### Wann bluhen die Lavendelfelder in der Provence?
 Das Hauptfenster liegt zwischen Mitte Juni und Mitte August. Echter Lavendel bluht fruher (Mitte Juni bis Mitte Juli), Lavandin spater (Juli bis Mitte August). Die Ernte beginnt ab Mitte Juli. Wer das volle Bluetebild erleben will, sollte Anfang bis Mitte Juli reisen.

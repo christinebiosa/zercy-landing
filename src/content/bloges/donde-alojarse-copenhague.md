@@ -75,7 +75,7 @@ Airbnb está regulado en Copenhague y restringido en algunos distritos. Existen 
 
 Si estás planificando Copenhague, cuéntale a Zercy tu enfoque: viaje de diseño, experiencia gastronómica, vacaciones en familia o naturaleza nórdica. Recibirás recomendaciones específicas de hoteles por barrio. Guarda tu selección en el [Zercy Logbook](https://www.zercy.app/logbook).
 
-## Preguntas Frecuentes
+## Preguntas frecuentes
 
 ### ¿Qué tan cara es Copenhague en comparación con otras capitales europeas?
 

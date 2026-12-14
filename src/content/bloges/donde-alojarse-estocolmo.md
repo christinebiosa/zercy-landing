@@ -73,7 +73,7 @@ Para Estocolmo, [Booking.com](https://www.booking.com) es fiable. Escandinavia e
 
 Si planeas Estocolmo, cuéntale a Zercy tu enfoque — ciudad vieja, cultura de diseño, excursión al archipiélago o luces del norte — y recibe recomendaciones de hoteles por barrio con enlaces de reserva. Guarda tu selección en el [Zercy Logbook](https://www.zercy.app/logbook).
 
-## Preguntas Frecuentes
+## Preguntas frecuentes
 
 ### ¿Cuánto cuesta el Museo Vasa en Estocolmo?
 

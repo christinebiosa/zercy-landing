@@ -63,7 +63,7 @@ Speichere die Auswahl im [Zercy Logbook](https://www.zercy.app/logbook), damit d
 - [Wo uebernachten in Rom](/blog/wo-uebernachten-rom/)
 - [Apulien Sueditalien Guide](/blog/apulien-sueditalien-guide/)
 
-## Haeufige Fragen
+## Häufige Fragen
 
 ### Welche Orte in Italien sind im Sommer am wenigsten ueberfuellt?
 Sueditalien (Apulien, Kalabrien, Basilikata) und die Dolomiten sind im Sommer ertraeglicher als Cinque Terre oder Amalfi. Sardinen und Sizilien haben auch im Sommer weniger Massen als die Ligurien-Kueeste, wenn man abseits der Hauptplayas bleibt.

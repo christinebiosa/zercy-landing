@@ -81,7 +81,7 @@ Halt deine Reisepläne, Tickets und Notizen an einem Ort fest: leg dir im [Zercy
 - [Airport-Hacks für entspanntes Reisen](/blog/airport-hacks/)
 - [Lohnt sich das Booking Genius Programm?](/blog/booking-genius-programm-lohnt-es-sich/)
 
-## FAQ
+## Häufige Fragen
 
 ### Ab wie vielen Attraktionen pro Tag lohnt sich ein City Pass?
 Als Faustregel ab drei kostenpflichtigen Attraktionen pro Tag. Bei zwei ist es knapp und hängt von den Einzelpreisen ab. Bei einer pro Tag zahlst du fast immer drauf.

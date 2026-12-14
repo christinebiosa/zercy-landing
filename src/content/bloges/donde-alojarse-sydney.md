@@ -75,7 +75,7 @@ Hostelworld es la mejor alternativa para hostels en Bondi y alojamientos económ
 
 Si estás planificando Sídney, cuéntale a Zercy tu enfoque: primera visita, vacaciones de playa, viaje de negocios o road trip por Australia. Recibirás recomendaciones de hoteles por barrio con enlaces de reserva. Guarda tus favoritos en el [Zercy Logbook](https://www.zercy.app/logbook).
 
-## Preguntas Frecuentes
+## Preguntas frecuentes
 
 ### ¿A qué distancia está Bondi Beach del centro?
 

@@ -77,7 +77,7 @@ Para Venecia, [Booking.com](https://www.booking.com) es la plataforma más fiabl
 
 Si planeas Venecia, cuéntale a Zercy tu enfoque — arte, romance, primera visita o viaje con presupuesto — y recibe recomendaciones de hoteles por sestiere con enlaces de reserva. Guarda tu selección en el [Zercy Logbook](https://www.zercy.app/logbook).
 
-## Preguntas Frecuentes
+## Preguntas frecuentes
 
 ### ¿Cuánto cuesta un hotel en Venecia?
 

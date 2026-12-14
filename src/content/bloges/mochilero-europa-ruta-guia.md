@@ -81,7 +81,7 @@ Empieza a planificar en [zercy.app](https://www.zercy.app/logbook).
 
 ---
 
-## Preguntas Frecuentes
+## Preguntas frecuentes
 
 ### ¿Cuándo es la mejor época para viajar en mochila por Europa?
 

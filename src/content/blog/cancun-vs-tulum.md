@@ -59,7 +59,7 @@ Kombinieren geht ubrigens gut. Drei Tage Cancun fur Entspannung und Ausgehen, dr
 
 Speichere die Auswahl im [Zercy Logbook](https://www.zercy.app/logbook), damit du beim Buchen alle Optionen zur Hand hast.
 
-## Haufige Fragen
+## Häufige Fragen
 
 ### Was ist der groesste Unterschied zwischen Cancun und Tulum?
 Cancun setzt auf All-Inclusive-Resorts, Party und grosse Hotelanlagen. Tulum ist kleinteiliger, teurer und setzt auf Boho-Atmosphare, Eco-Lodges und Cenoten-Nahe. Beide haben schoene Strande, aber ein vollig anderes Reisegefuhl.

@@ -77,7 +77,7 @@ Para Wellington, [Booking.com](https://www.booking.com) funciona mejor para hote
 
 ¿Wellington como parte de un road trip por Nueva Zelanda? Cuéntale a Zercy tu plan. Recibirás recomendaciones de hoteles coordinadas tanto para la Isla Norte como para la Isla Sur. Guarda todo en el [Zercy Logbook](https://www.zercy.app/logbook).
 
-## Preguntas Frecuentes
+## Preguntas frecuentes
 
 ### ¿Cómo llego de Wellington a la Isla Sur?
 

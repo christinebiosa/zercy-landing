@@ -96,7 +96,7 @@ You can record your trips, bays and routes in the [Zercy Logbook](https://www.ze
 - [Is the Booking Genius program worth it?](/en/blog/booking-genius-program-worth-it/)
 - [Airport hacks that actually help](/en/blog/airport-hacks/)
 
-## FAQ
+## Frequently Asked Questions
 
 **Do I need a sailing license?**
 For bareboat yes, in most regions a recognized license plus some radio experience is mandatory. With a skipper or in a cabin charter you need none, a professional sails the boat.

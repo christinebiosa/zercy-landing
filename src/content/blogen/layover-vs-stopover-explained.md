@@ -1,7 +1,7 @@
 ---
 title: "Layover vs Stopover Explained: The Difference and How to Add a Free Stopover"
-metaTitle: "Layover vs Stopover: Difference + Free Stopovers Explained"
-description: "A layover and a stopover are not the same thing. Knowing the difference lets you visit an extra city for free on routes you already fly. Here is exactly how it works."
+metaTitle: "Layover vs Stopover: The Difference and Free Stopovers"
+description: "A layover is a wait between two flights, a stopover is a planned stay of a few days in the connecting city. Which airlines let you add one for free on long-haul routes, and how to book it."
 pubDate: 2026-06-12
 category: "Smart Travel"
 readingTime: 7

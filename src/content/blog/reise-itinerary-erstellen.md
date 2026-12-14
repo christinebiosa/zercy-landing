@@ -86,7 +86,7 @@ Wenn du Reiseoptionen, Verbindungen und Unterkuenfte fuer dein Itinerary zusamme
 
 ---
 
-## Haeufige Fragen
+## Häufige Fragen
 
 ### Was ist der Unterschied zwischen einem Itinerary und einem Reiseplan?
 Ein Reiseplan ist ein Oberbegriff fuer alles, was du fuer eine Reise vorbereitest. Ein Itinerary ist das Tagesablauf-Dokument: konkrete Orte, Zeiten und Aktivitaeten pro Tag. Mancher nennt beides dasselbe. Gemeint ist immer die strukturierte Tagesplanung.

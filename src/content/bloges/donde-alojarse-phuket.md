@@ -73,7 +73,7 @@ Para Phuket, [Booking.com](https://www.booking.com) es la plataforma más fiable
 
 Si planeas Phuket, cuéntale a Zercy tu enfoque — fiesta, vacaciones en familia, lujo o buceo — y recibe recomendaciones de hoteles por zona de playa con enlaces de reserva. Guarda tu selección en el [Zercy Logbook](https://www.zercy.app/logbook).
 
-## Preguntas Frecuentes
+## Preguntas frecuentes
 
 ### ¿Qué playa es mejor en Phuket?
 

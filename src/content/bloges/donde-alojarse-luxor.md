@@ -65,7 +65,7 @@ Para Luxor, la elección del hotel también es una elección logística. La Corn
 
 ¿Planeas Egipto con Luxor y El Cairo? Cuéntale a Zercy tu ruta. Recibirás recomendaciones de hoteles para ambas ciudades más opciones de crucero por el Nilo entre Luxor y Asuán. Guarda la selección en el [Zercy Logbook](https://www.zercy.app/logbook).
 
-## Preguntas Frecuentes
+## Preguntas frecuentes
 
 ### ¿Cuándo es la mejor época para visitar Luxor?
 

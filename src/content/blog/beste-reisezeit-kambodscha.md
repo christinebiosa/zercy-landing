@@ -71,7 +71,7 @@ Speichere die Auswahl im [Zercy Logbook](https://www.zercy.app/logbook), damit d
 - [Vietnam 2 Wochen Route](/blog/vietnam-2-wochen-route/)
 - [Suedostasien mit kleinem Budget](/blog/suedostasien-budget-reisen/)
 
-## Haeufige Fragen
+## Häufige Fragen
 
 ### Wann ist die beste Reisezeit fuer Kambodscha?
 November bis Maerz bietet die besten Bedingungen fuer Angkor und die meisten Regionen. Wer Menschenmassen meidet, waehlt November oder fruehen Maerz, wenn das Wetter noch gut aber der Touristenstrom geringer ist. Die Kueste ist auch im Oktober/November ausgezeichnet.

@@ -65,7 +65,7 @@ Halte deine Flüge, Hotels und Pläne an einem Ort fest, statt in zehn E-Mails z
 - [Flug umbuchen oder stornieren: der Guide](/blog/flug-umbuchen-stornieren-guide/)
 - [Reiseversicherung: was lohnt sich wirklich?](/blog/reiseversicherung-was-lohnt-sich/)
 
-## FAQ
+## Häufige Fragen
 
 ### Wie lange rückwirkend kann ich Flugentschädigung einfordern?
 In Deutschland gilt meist eine Frist von drei Jahren, gerechnet ab dem Ende des Jahres, in dem der Flug stattfand. Ein Flug aus dem Vorjahr ist also fast immer noch drin. In anderen EU-Ländern gelten teils längere Fristen. Im Zweifel lass den Anspruch von einem Service prüfen, dort siehst du sofort, ob er noch gültig ist.

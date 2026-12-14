@@ -1,7 +1,7 @@
 ---
 title: "Clase Business: ¿Cuándo vale la pena el gasto extra?"
-metaTitle: "Clase Business: ¿Cuándo vale la pena? Guía 2026 | Zercy"
-description: "La clase business no es solo lujo. En vuelos de más de 8 horas o en ocasiones especiales, la diferencia es real. Esta guía explica cuándo merece la pena y cómo conseguirla más barata."
+metaTitle: "Clase business: ¿vale la pena? Cuándo sí y cuándo no"
+description: "La clase business cuesta tres o cuatro veces más que turista. Vale la pena en vuelos de más de 8 horas, y en rutas con poca demanda la diferencia puede bajar a 200 o 300 dólares. Así la consigues."
 pubDate: 2026-05-27
 category: "Viajes de negocios"
 readingTime: 8

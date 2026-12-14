@@ -93,7 +93,7 @@ Oaxaca no es un destino de todo incluido. Eso cambia la lógica de reserva compl
 
 ¿No sabes qué barrio encaja con tu viaje? Cuéntale a Zercy lo que buscas: hotel boutique en Jalatlaco o posada económica en Reforma, viaje en pareja o en familia, estancia corta o semana entera. Recibirás sugerencias concretas con enlaces de reserva. Guarda tu selección en el [Zercy Logbook](https://www.zercy.app/logbook) para tener todas las opciones a mano cuando reserves.
 
-## Preguntas Frecuentes
+## Preguntas frecuentes
 
 ### ¿Cuántos días se necesitan para visitar Oaxaca?
 

@@ -73,7 +73,7 @@ Para Dublín, [Booking.com](https://www.booking.com) es la plataforma más fiabl
 
 Si planeas Dublín, cuéntale a Zercy tu enfoque — cultura de pub, naturaleza irlandesa, primera visita o negocios — y recibe recomendaciones de hoteles por barrio con enlaces de reserva. Guarda tu selección en el [Zercy Logbook](https://www.zercy.app/logbook).
 
-## Preguntas Frecuentes
+## Preguntas frecuentes
 
 ### ¿Qué barrio es más económico en Dublín?
 

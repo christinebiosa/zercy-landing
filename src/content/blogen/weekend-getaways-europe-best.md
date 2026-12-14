@@ -1,7 +1,7 @@
 ---
 title: "Weekend Getaways Europe: Best Short Trip Destinations 2026"
-metaTitle: "Weekend Getaways Europe 2026: Best Short Trips | Zercy"
-description: "Prague, Vienna, Lisbon: The best weekend getaways from Germany and Central Europe. How to plan 48 hours perfectly, find cheap flights and what a weekend all-in costs."
+metaTitle: "Weekend Trip Ideas Europe 2026: Best 48-Hour Getaways"
+description: "Prague, Vienna or Lisbon in 48 hours: weekend trip ideas across Europe with real numbers. Trains from €15, direct flights from €60, and what a full weekend costs all in."
 pubDate: 2026-05-25
 category: "Smart Travel"
 readingTime: 7

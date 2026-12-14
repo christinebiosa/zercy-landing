@@ -73,7 +73,7 @@ Para los resorts de Antalya, comparar precios vale la pena. [Booking.com](https:
 
 Si planeas Antalya, cuéntale a Zercy tu enfoque — todo incluido, viaje cultural, golf o playa — y recibe recomendaciones de hoteles con enlaces de reserva. Guarda tu selección en el [Zercy Logbook](https://www.zercy.app/logbook).
 
-## Preguntas Frecuentes
+## Preguntas frecuentes
 
 ### ¿Qué zona es más económica en Antalya?
 

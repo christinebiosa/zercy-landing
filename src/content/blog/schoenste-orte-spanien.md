@@ -58,7 +58,7 @@ Speichere die Auswahl im [Zercy Logbook](https://www.zercy.app/logbook), damit d
 - [Wo uebernachten in Barcelona](/blog/wo-uebernachten-barcelona/)
 - [Schoenste Straende Europa 2026](/blog/schoenste-straende-europa-2026/)
 
-## Haeufige Fragen
+## Häufige Fragen
 
 ### Welches ist die schoenste Region in Spanien?
 Andalusien bietet die groesste visuelle Vielfalt: Weissdoerfer, maurische Architektur, Atlantikkueste. Der Norden (Picos de Europa, San Sebastian) ist wildromantisch und weniger touristisch. Mallorca und die Kanaren sind fuer Strand- und Natururlauber ideal.

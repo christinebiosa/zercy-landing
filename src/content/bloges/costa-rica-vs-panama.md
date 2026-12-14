@@ -1,7 +1,7 @@
 ---
 title: "Costa Rica vs Panamá: ¿Cuál elegir para tu viaje?"
-metaTitle: "Costa Rica vs Panamá: Comparación honesta 2026"
-description: "¿Costa Rica o Panamá? Ambos tienen selva, playas y fauna increíble, pero atraen a viajeros distintos. Costos, naturaleza e infraestructura: comparación completa."
+metaTitle: "Costa Rica o Panamá: comparación de costos y naturaleza"
+description: "¿Costa Rica o Panamá? Costa Rica concentra cerca del 5 % de las especies del mundo, pero solo las entradas a parques suman de 200 a 300 dólares. Costos, playas e infraestructura, comparados."
 pubDate: 2026-06-12
 category: "Destinos"
 readingTime: 7

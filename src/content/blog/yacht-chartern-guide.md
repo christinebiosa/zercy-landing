@@ -96,7 +96,7 @@ Deine Törns, Buchten und Routen kannst du im [Zercy Logbook](https://www.zercy.
 - [Lohnt sich das Booking-Genius-Programm?](/blog/booking-genius-programm-lohnt-es-sich/)
 - [Reiseversicherung: was lohnt sich wirklich?](/blog/reiseversicherung-was-lohnt-sich/)
 
-## FAQ
+## Häufige Fragen
 
 **Brauche ich einen Segelschein?**
 Für Bareboat ja, in den meisten Revieren ist ein anerkannter Schein plus etwas Funkerfahrung Pflicht. Mit Skipper oder im Kabinen-Charter brauchst du keinen, dann fährt ein Profi.

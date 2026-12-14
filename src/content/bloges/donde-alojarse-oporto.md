@@ -73,7 +73,7 @@ Para Oporto, [Booking.com](https://www.booking.com) es la mejor plataforma. El i
 
 Si estás planificando Oporto, cuéntale a Zercy tu enfoque: primera visita, vino y gastronomía, fotografía o excursión desde Lisboa. Recibirás recomendaciones específicas con enlaces de reserva. Guarda tu selección en el [Zercy Logbook](https://www.zercy.app/logbook).
 
-## Preguntas Frecuentes
+## Preguntas frecuentes
 
 ### ¿A qué distancia está Oporto de Lisboa?
 
