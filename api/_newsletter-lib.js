@@ -105,9 +105,9 @@ function button(url, label) {
 
 // ── Bestätigungs-Mail (Double-Opt-in) ────────────────────────────────────────
 const CONFIRM = {
-  de: { subject: 'Bitte bestätige deine Anmeldung zum Zercy Pick', hi: 'Fast geschafft.', body: 'Bitte bestätige mit einem Klick, dass du den wöchentlichen Zercy Pick bekommen möchtest: eine Stadt, drei Hotels für jedes Budget und ein Flug-Tipp.', btn: 'Anmeldung bestätigen', ignore: 'Du hast dich nicht angemeldet? Dann ignoriere diese E-Mail einfach. Ohne Klick bekommst du nichts von uns.' },
-  en: { subject: 'Please confirm your Zercy Pick subscription', hi: 'Almost there.', body: 'Please confirm with one click that you want the weekly Zercy Pick: one city, three hotels for every budget and one flight tip.', btn: 'Confirm subscription', ignore: "Didn't sign up? Just ignore this email. Without the click you won't hear from us." },
-  es: { subject: 'Confirma tu suscripción al Zercy Pick', hi: 'Ya casi está.', body: 'Confirma con un clic que quieres recibir el Zercy Pick semanal: una ciudad, tres hoteles para cada presupuesto y un consejo de vuelo.', btn: 'Confirmar suscripción', ignore: '¿No te suscribiste? Ignora este correo. Sin el clic no recibirás nada de nuestra parte.' },
+  de: { subject: 'Bitte bestätige deine Anmeldung zum Zercy Pick', hi: 'Fast geschafft.', body: 'Bitte bestätige mit einem Klick, dass du alle zwei Wochen den Zercy Pick bekommen möchtest: eine Stadt, drei Hotels für jedes Budget und ein Flug-Tipp.', btn: 'Anmeldung bestätigen', ignore: 'Du hast dich nicht angemeldet? Dann ignoriere diese E-Mail einfach. Ohne Klick bekommst du nichts von uns.' },
+  en: { subject: 'Please confirm your Zercy Pick subscription', hi: 'Almost there.', body: 'Please confirm with one click that you want the Zercy Pick every two weeks: one city, three hotels for every budget and one flight tip.', btn: 'Confirm subscription', ignore: "Didn't sign up? Just ignore this email. Without the click you won't hear from us." },
+  es: { subject: 'Confirma tu suscripción al Zercy Pick', hi: 'Ya casi está.', body: 'Confirma con un clic que quieres recibir el Zercy Pick cada dos semanas: una ciudad, tres hoteles para cada presupuesto y un consejo de vuelo.', btn: 'Confirmar suscripción', ignore: '¿No te suscribiste? Ignora este correo. Sin el clic no recibirás nada de nuestra parte.' },
 };
 export function confirmMail(lang, confirmUrl) {
   const c = CONFIRM[lang];
@@ -119,9 +119,9 @@ export function confirmMail(lang, confirmUrl) {
 
 // ── Willkommens-Mail (nach Bestätigung) ──────────────────────────────────────
 const WELCOME = {
-  de: { subject: 'Willkommen beim Zercy Pick', hi: 'Schön, dass du dabei bist.', body: 'Ab jetzt bekommst du jede Woche den Zercy Pick: eine Stadt, die es wert ist, drei Hotel-Empfehlungen für jedes Budget und einen Flug-Tipp. Kurz, konkret, ohne Füller.', btn: 'Zercy ausprobieren' },
-  en: { subject: 'Welcome to the Zercy Pick', hi: 'Good to have you.', body: 'From now on you get the Zercy Pick every week: one city worth your time, three hotel picks for every budget and one flight tip. Short, specific, no filler.', btn: 'Try Zercy' },
-  es: { subject: 'Te damos la bienvenida al Zercy Pick', hi: 'Qué bueno tenerte aquí.', body: 'Desde ahora recibes cada semana el Zercy Pick: una ciudad que vale la pena, tres hoteles para cada presupuesto y un consejo de vuelo. Breve, concreto, sin relleno.', btn: 'Probar Zercy' },
+  de: { subject: 'Willkommen beim Zercy Pick', hi: 'Schön, dass du dabei bist.', body: 'Ab jetzt bekommst du alle zwei Wochen den Zercy Pick: eine Stadt, die es wert ist, drei Hotel-Empfehlungen für jedes Budget und einen Flug-Tipp. Kurz, konkret, ohne Füller.', btn: 'Zercy ausprobieren' },
+  en: { subject: 'Welcome to the Zercy Pick', hi: 'Good to have you.', body: 'From now on you get the Zercy Pick every two weeks: one city worth your time, three hotel picks for every budget and one flight tip. Short, specific, no filler.', btn: 'Try Zercy' },
+  es: { subject: 'Te damos la bienvenida al Zercy Pick', hi: 'Qué bueno tenerte aquí.', body: 'Desde ahora recibes cada dos semanas el Zercy Pick: una ciudad que vale la pena, tres hoteles para cada presupuesto y un consejo de vuelo. Breve, concreto, sin relleno.', btn: 'Probar Zercy' },
 };
 export function welcomeMail(lang, unsubUrl) {
   const c = WELCOME[lang];
@@ -133,9 +133,9 @@ export function welcomeMail(lang, unsubUrl) {
 
 // ── Ausgabe (wöchentlicher Newsletter) aus public/newsletter/latest.json ─────
 const ISSUE = {
-  de: { city: 'Stadt der Woche', hotels: 'Drei Hotels für jedes Budget', guide: 'Zum ganzen Stadtteil-Guide', tip: 'Flug-Tipp der Woche', posts: 'Neu im Blog', plan: 'Reise mit Zercy planen' },
-  en: { city: 'City of the week', hotels: 'Three hotels for every budget', guide: 'Read the full neighborhood guide', tip: 'Flight tip of the week', posts: 'New on the blog', plan: 'Plan your trip with Zercy' },
-  es: { city: 'Ciudad de la semana', hotels: 'Tres hoteles para cada presupuesto', guide: 'Ver la guía completa por barrios', tip: 'Consejo de vuelo de la semana', posts: 'Nuevo en el blog', plan: 'Planifica tu viaje con Zercy' },
+  de: { city: 'Stadt-Tipp', hotels: 'Drei Hotels für jedes Budget', guide: 'Zum ganzen Stadtteil-Guide', tip: 'Flug-Tipp', posts: 'Neu im Blog', plan: 'Reise mit Zercy planen' },
+  en: { city: 'City pick', hotels: 'Three hotels for every budget', guide: 'Read the full neighborhood guide', tip: 'Flight tip', posts: 'New on the blog', plan: 'Plan your trip with Zercy' },
+  es: { city: 'Ciudad recomendada', hotels: 'Tres hoteles para cada presupuesto', guide: 'Ver la guía completa por barrios', tip: 'Consejo de vuelo', posts: 'Nuevo en el blog', plan: 'Planifica tu viaje con Zercy' },
 };
 export function issueMail(lang, issue, unsubUrl) {
   const d = issue[lang];
