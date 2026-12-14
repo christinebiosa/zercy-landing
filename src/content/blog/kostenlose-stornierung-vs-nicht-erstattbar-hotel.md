@@ -99,7 +99,7 @@ Der Aufpreis für kostenlose Stornierung liegt typisch bei 10-20 % gegenüber de
 In der Regel verfällt der komplette Betrag, du bekommst kein Geld zurück. Manche Hotels zeigen sich aus Kulanz flexibel, vor allem wenn du sehr früh absagst oder umbuchst statt stornierst. Verlassen solltest du dich darauf aber nicht, denn ein Anspruch besteht nicht.
 
 ### Wie kann ich eine nicht erstattbare Buchung umbuchen?
-Manchmal ja, denn einige Hotels erlauben eine Datumsverschiebung gegen geringe Gebühr oder kostenlos, auch wenn eine Stornierung ausgeschlossen ist. Frag direkt beim Hotel oder über den Kundenservice der Plattform nach. Das ist oft die bessere Lösung als die Buchung komplett verfallen zu lassen.
+Nicht immer, aber einige Hotels erlauben eine Datumsverschiebung gegen geringe Gebühr oder kostenlos, auch wenn eine Stornierung ausgeschlossen ist. Frag direkt beim Hotel oder über den Kundenservice der Plattform nach. Das ist oft die bessere Lösung als die Buchung komplett verfallen zu lassen.
 
 ### Welche Rate solltest du buchen, wenn du unsicher bist?
 Im Zweifel die flexible Rate. Der Aufpreis ist meist klein, und du behältst die Freiheit, neu zu buchen, abzusagen oder umzuplanen. Nicht erstattbar lohnt sich nur, wenn du dir zu 100 % sicher bist und der Rabatt deutlich ausfällt.
