@@ -1273,3 +1273,8 @@ Der "Stadtführer / City Guide Finder / Guía de ciudades"-Dropdown auf allen 3 
 - **Nie wieder eine manuelle `public/sitemap.xml` anlegen** — die alte wurde am 2026-04-17 gelöscht, weil sie nur 11 von 75 Seiten enthielt.
 - Google Search Console ist eingerichtet (Property: zercy.app). Die Sitemap dort ist submitted.
 - Google findet neue Seiten automatisch via `lastmod` in der Sitemap (typisch 1–3 Tage nach Deploy). Kein manueller Ping nötig (deprecated seit 2023).
+
+## 📘 Facebook: Reel + Bild-Beitrag (Regel seit 2026-12-14)
+- Zu jedem Reel postet `scripts/post-social.mjs` zusätzlich einen normalen Bild-Beitrag (Slide 1 + `caption-facebook.txt` mit Artikel-Link) in die Chronik. Zwei FB-Beiträge pro Tag sind gewollt.
+- Nachreichen: `node scripts/post-social.mjs <slug> --fb-photo-only`.
+- Vor JEDEM Retry von `post-social.mjs` erst per Graph API prüfen, ob der Post schon existiert (Skript meldet manchmal „fetch failed", obwohl gepostet wurde, sonst Doppelpost).
