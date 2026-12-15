@@ -4,6 +4,7 @@
 // via Meta Graph API. Medien muessen vorher per prep-social-media.mjs + Deploy oeffentlich sein.
 // Usage: node scripts/post-social.mjs tokyo
 //   --ig-only / --fb-only   nur eine Plattform
+//   --fb-photo-only         nur den zusaetzlichen FB-Bild-Beitrag (Slide 1 + Text + Link)
 //   --dry-run               nur Medien-URLs pruefen, NICHT posten
 import { readFileSync, readdirSync, existsSync } from 'fs';
 import { homedir } from 'os';
@@ -114,6 +115,19 @@ async function postFacebook(slug, pageTok) {
   return v.id;
 }
 
+// Zusaetzlicher Bild-Beitrag (Slide 1 + Text + klickbarer Artikel-Link) in der Seiten-Chronik.
+// Regel seit 14.12.2026: zu jedem Reel auch ein normaler FB-Post. Fehler hier sind NICHT fatal,
+// damit der Tages-Poster das Reel nicht erneut postet (Doppelpost-Gefahr).
+async function postFacebookPhoto(slug, pageTok) {
+  const imgUrl = `${PUBLIC_BASE}/${slug}/slide-01.jpg`;
+  const caption = readFileSync(path.join(BASE, 'social-output', slug, 'caption-facebook.txt'), 'utf8').trim();
+  console.log('  🖼️ FB: Bild-Beitrag posten...');
+  await assertPublic(imgUrl);
+  const p = await graph(`${cfg.fb_page_id}/photos`, { method: 'POST', params: { url: imgUrl, message: caption }, token: pageTok });
+  console.log(`  ✅ FB-Bild-Beitrag gepostet: ${p.post_id || p.id}`);
+  return p.id;
+}
+
 async function main() {
   const slug = process.argv[2];
   if (!slug) { console.error('Usage: node scripts/post-social.mjs <slug> [--ig-only|--fb-only|--dry-run]'); process.exit(1); }
@@ -121,6 +135,7 @@ async function main() {
   const igOnly = args.includes('--ig-only');
   const fbOnly = args.includes('--fb-only');
   const dry = args.includes('--dry-run');
+  const photoOnly = args.includes('--fb-photo-only');
 
   if (!cfg.system_user_token || !cfg.ig_user_id || !cfg.fb_page_id) throw new Error('meta-api.json unvollstaendig');
 
@@ -137,8 +152,13 @@ async function main() {
     return;
   }
 
+  if (photoOnly) { await postFacebookPhoto(slug, pageTok); return; }
   if (!fbOnly) await postInstagram(slug, pageTok);
-  if (!igOnly) await postFacebook(slug, pageTok);
+  if (!igOnly) {
+    await postFacebook(slug, pageTok);
+    try { await postFacebookPhoto(slug, pageTok); }
+    catch (e) { console.log(`  ⚠️ FB-Bild-Beitrag fehlgeschlagen (Reel ist live, NICHT erneut posten): ${e.message}`); }
+  }
   console.log(`\n✅ Fertig: ${slug} ist live.`);
 }
 
