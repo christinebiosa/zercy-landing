@@ -247,6 +247,17 @@ Flags: `--skip-deploy` (Medien schon live), `--ig-only`, `--fb-only`, `--no-post
 
 Alle 7 Seiten rendern über `/src/layouts/ZercyLayout.astro` — der Hauptteil der Logik liegt dort.
 
+## 🎬 Erklärvideo auf der Startseite (seit 2026-12-23)
+- Sitzt im Abschnitt „So funktioniert's“ unter den drei Schritten (`.reel-box` in `ZercyLayout.astro`). Dateien: `public/video/zercy-reel-{de,en,es}.mp4` (1280×720, je ca. 2,9 MB) + gleichnamiges `.jpg` als Vorschaubild. DE/EN/ES haben eine eigene Fassung, FR/NL/IT/PT zeigen EN (Hinweis in der Bildunterschrift).
+- Das Video wird erst beim Klick geladen (kein Autoplay, kein `<video>` im HTML), damit die Seite schnell bleibt. So lassen.
+- Quellen + Neubau: `~/Claude Code Projects/reel-studio/zercy-upwork/` (nicht in dieses Repo legen, sonst bläht es den Deploy auf).
+- Musik „Electrodoodle“ von Kevin MacLeod (CC BY 4.0): die Namensnennung auf der Schlusskarte muss im Video bleiben.
+
+## 🌐 Ergebnis-Karten: nie feste deutsche Beschriftungen (Regel seit 2026-12-23)
+Texte, die per JS in die Ergebnis-Karten geschrieben werden (Abschnittstitel, Hinweise, Preiszusätze), IMMER über `zx({ de, en, es, fr, nl, it, pt })` oder das `L`-Objekt holen, nie als festen deutschen String und nie `t(lang,'from')` für „ab Preis“ zweckentfremden (das ist das Abflug-„Von“). Gefunden am 23.12.2026: „Touren & Tickets“, „Mietwagen ab“, „Flughafentransfer“, „Im Roundtrip-Preis bereits enthalten.“, „Hotels in“, „Von €“.
+- [ ] Nach Änderungen an Ergebnis-Vorlagen: `grep -n "Mietwagen\|Touren\|Flughafen\|enthalten" src/layouts/ZercyLayout.astro` darf nur Treffer innerhalb von `zx({…})` oder im `L`-Objekt zeigen.
+- [ ] Blog-Vorlagen (6 Dateien: `[slug].astro` + `index.astro` in DE/EN/ES) haben eine Handy-Regel für den Seitenkopf (`@media (max-width: 560px)`); neue Kopf-Elemente bei 390 px und 360 px prüfen.
+
 ## Design-System
 | Token | Wert |
 |-------|------|

@@ -123,6 +123,8 @@ const destinationPosts = [...posts]
     .btn-nav-blog:hover { background: #EA6C0A; color: #fff !important; }
     .btn-nav-logbook { background: var(--blue); color: #fff !important; }
     .btn-nav-logbook:hover { opacity: 0.85; color: #fff !important; }
+    /* Handy: Kopfzeile darf nicht ueberlappen (Logo + Pillen + Sprachen) */
+    @media (max-width: 560px) { header { padding: 0.7rem 1rem; } .nav-inner { gap: 0.5rem; } .logo { flex-shrink: 0; } .logo-text { font-size: 1.1rem; } .nav-links { gap: 0.5rem; } .btn-nav-pill { padding: 5px 10px; font-size: 0.76rem; } .blog-lang-switch { gap: 4px; font-size: 0.76rem; } .nav-try { display: none; } }
     .blog-lang-switch { display: flex; align-items: center; gap: 6px; font-size: 0.82rem; font-weight: 600; letter-spacing: 0.04em; }
     .blog-lang { color: #94A3B8; text-decoration: none !important; transition: color 0.2s; }
     .blog-lang.active { color: var(--navy); }

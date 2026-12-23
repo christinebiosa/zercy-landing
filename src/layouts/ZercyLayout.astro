@@ -22,6 +22,19 @@ const FOOTER_LABELS: Record<string, { about: string; privacy: string; legal: str
   pt: { about: 'Sobre', privacy: 'Privacidade', legal: 'Aviso legal', terms: 'Termos' },
 };
 const fl = FOOTER_LABELS[lang] || FOOTER_LABELS.en;
+
+// Erklaervideo im Abschnitt "So funktioniert's": eigene Fassung fuer DE/EN/ES, sonst EN.
+const reelLang = ['de', 'en', 'es'].includes(lang) ? lang : 'en';
+const REEL_LABELS: Record<string, { play: string; caption: string }> = {
+  de: { play: 'Video abspielen: Zercy in 28 Sekunden', caption: 'Zercy in 28 Sekunden' },
+  en: { play: 'Play video: Zercy in 28 seconds', caption: 'Zercy in 28 seconds' },
+  es: { play: 'Reproducir vídeo: Zercy en 28 segundos', caption: 'Zercy en 28 segundos' },
+  fr: { play: 'Lire la vidéo : Zercy en 28 secondes', caption: 'Zercy en 28 secondes (en anglais)' },
+  nl: { play: 'Video afspelen: Zercy in 28 seconden', caption: 'Zercy in 28 seconden (Engels)' },
+  it: { play: 'Riproduci il video: Zercy in 28 secondi', caption: 'Zercy in 28 secondi (in inglese)' },
+  pt: { play: 'Reproduzir vídeo: Zercy em 28 segundos', caption: 'Zercy em 28 segundos (em inglês)' },
+};
+const rl = REEL_LABELS[lang] || REEL_LABELS.en;
 ---
 
 <!DOCTYPE html>
@@ -278,6 +291,13 @@ const fl = FOOTER_LABELS[lang] || FOOTER_LABELS.en;
           </>
         ))}
       </div>
+      <figure class="reel-box">
+        <button type="button" class="reel-poster" data-reel-src={`/video/zercy-reel-${reelLang}.mp4`} aria-label={rl.play}>
+          <img src={`/video/zercy-reel-${reelLang}.jpg`} alt="" width="1280" height="720" loading="lazy" decoding="async" />
+          <span class="reel-play" aria-hidden="true"><svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l11-6.5z"/></svg></span>
+        </button>
+        <figcaption>{rl.caption}</figcaption>
+      </figure>
       <div style="text-align:center;margin-top:2.5rem;">
         <button onclick="scrollToSearch()" class="btn-primary cta-btn">
           {c.ctaBtn}
@@ -579,6 +599,17 @@ const fl = FOOTER_LABELS[lang] || FOOTER_LABELS.en;
   .step-content p { font-size: 0.95rem; color: var(--slate); line-height: 1.65; }
   .step-connector { padding-left: 23px; height: 40px; display: flex; align-items: center; }
   .connector-line { width: 2px; height: 40px; background: linear-gradient(to bottom, var(--ocean-blue), var(--sunset-orange)); opacity: 0.3; margin-left: 1px; }
+
+  .reel-box { max-width: 760px; margin: 3rem auto 0; }
+  .reel-poster { position: relative; display: block; width: 100%; padding: 0; border: 0; border-radius: 18px; overflow: hidden; cursor: pointer; background: #0a1020; box-shadow: 0 18px 50px rgba(15,23,42,0.18); aspect-ratio: 16 / 9; }
+  .reel-poster img { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform 0.4s ease; }
+  .reel-poster:hover img { transform: scale(1.02); }
+  .reel-play { position: absolute; left: 50%; top: 50%; width: 76px; height: 76px; margin: -38px 0 0 -38px; border-radius: 50%; background: var(--sunset-orange); color: #fff; display: flex; align-items: center; justify-content: center; padding-left: 4px; box-shadow: 0 10px 30px rgba(0,0,0,0.35); transition: transform 0.2s ease; }
+  .reel-poster:hover .reel-play { transform: scale(1.08); }
+  .reel-poster:focus-visible { outline: 3px solid var(--ocean-blue); outline-offset: 3px; }
+  .reel-box video { display: block; width: 100%; aspect-ratio: 16 / 9; border-radius: 18px; background: #0a1020; box-shadow: 0 18px 50px rgba(15,23,42,0.18); }
+  .reel-box figcaption { text-align: center; font-size: 0.85rem; color: var(--slate); margin-top: 0.8rem; }
+  @media (max-width: 600px) { .reel-box { margin-top: 2.2rem; } .reel-poster, .reel-box video { border-radius: 14px; } .reel-play { width: 62px; height: 62px; margin: -31px 0 0 -31px; } }
 
   .logbook-promo { background: var(--warm-white); padding: 80px 0; border-top: 1px solid var(--border-light); }
   .logbook-promo-inner { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: center; }
@@ -1142,7 +1173,17 @@ const zercyUrls = {
 };
 if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
 window.scrollTo(0, 0);
+// Erklaervideo: erst beim Klick laden (haelt die Seite schnell)
+document.querySelectorAll('.reel-poster').forEach((btn) => btn.addEventListener('click', () => {
+  const v = document.createElement('video');
+  v.src = btn.dataset.reelSrc; v.controls = true; v.playsInline = true; v.preload = 'auto';
+  v.poster = btn.querySelector('img').src; v.setAttribute('aria-label', btn.getAttribute('aria-label'));
+  btn.replaceWith(v); v.play().catch(() => {}); v.focus();
+}));
+
 let zercyLang = window.__ZERCY_LANG__ || 'de';
+// Kurztexte in der UI-Sprache (Fallback EN). Nie feste deutsche Beschriftungen in Ergebnis-Karten.
+const zx = (m) => m[zercyLang] || m.en;
 let allInsights = [];
 let chatHistory = [];
 let chatDestination = '';
@@ -2106,7 +2147,7 @@ function extraComponentsHtml(d, skipHotel = false) {
     const bookingSearchUrl = zercyUrls.bookingHotels(searchDest, ci, co1);
     const expediaSearchUrl = zercyUrls.expediaHotels(searchDest, ci, co1);
     const hpId1 = 'hp-' + Math.random().toString(36).slice(2, 8);
-    const sectionTitle = hotelName ? `🏨 ${hotelName}` : `🏨 Hotels in ${d.hotel.destination}`;
+    const sectionTitle = hotelName ? `🏨 ${hotelName}` : `🏨 ${zx({ de:'Hotels in', en:'Hotels in', es:'Hoteles en', fr:'Hôtels à', nl:'Hotels in', it:'Hotel a', pt:'Hotéis em' })} ${d.hotel.destination}`;
     const officialBtn = hotelName ? `<a class="hotel-btn" style="background:#111827;color:#fff;" href="https://www.google.com/search?q=${encodeURIComponent(hotelName + ' official website')}" target="_blank" rel="noopener">ℹ️ About this hotel</a>` : '';
     html += `<div class="ap-section purple" style="margin-top:0.8rem;">
       <div class="ap-section-header">${sectionTitle} <span class="hotel-price-from"></span></div>
@@ -2122,7 +2163,7 @@ function extraComponentsHtml(d, skipHotel = false) {
   if (d.car?.pickup_city && !d.car_only) {
     const expCarUrl = zercyUrls.expediaCars(d.car.pickup_city, d.car.pickup_date, d.car.dropoff_date);
     const dcCarUrl = zercyUrls.discoverCars(d.car.pickup_city);
-    const carTitle = zercyLang === 'de' ? `Mietwagen ab ${d.car.pickup_city}` : `Car rental in ${d.car.pickup_city}`;
+    const carTitle = `${zx({ de:'Mietwagen ab', en:'Car rental in', es:'Alquiler de coche en', fr:'Location de voiture à', nl:'Huurauto in', it:'Noleggio auto a', pt:'Aluguer de carro em' })} ${d.car.pickup_city}`;
     html += `<div class="ap-section orange" style="margin-top:0.8rem;">
       <div class="ap-section-header">🚗 ${carTitle}</div>
       <div class="ap-section-body" style="display:flex;gap:0.5rem;flex-wrap:wrap;">
@@ -2258,7 +2299,7 @@ function hotelOnlyHtml(d) {
   <div class="card" style="margin-top:1rem;">
     <div class="card-header">
       <div class="card-icon">🏨</div>
-      <div class="card-title">${hotelName || (lang === 'de' ? `Hotels in ${dest}` : `Hotels in ${dest}`)} <span class="hotel-price-from"></span></div>
+      <div class="card-title">${hotelName || `${zx({ de:'Hotels in', en:'Hotels in', es:'Hoteles en', fr:'Hôtels à', nl:'Hotels in', it:'Hotel a', pt:'Hotéis em' })} ${dest}`} <span class="hotel-price-from"></span></div>
     </div>
     <div class="ap-section-body" data-hotel-prices="hp-${Math.random().toString(36).slice(2,8)}" data-hotel-dest="${dest.replace(/"/g,'&quot;')}" data-hotel-ci="${ci}" data-hotel-co="${co}" style="display:flex;gap:0.5rem;flex-wrap:wrap;padding:0.8rem 0 0.2rem;">
       ${officialBtnHotelOnly}
@@ -2589,7 +2630,7 @@ function buildResultsHtml(d, id) {
             return `<div class="ap-section blue">
               <div class="ap-section-header">${flightHeader}</div>
               <div class="ap-section-body">
-                <div style="font-size:0.78rem;color:#94a3b8;padding:0.2rem 0 0.4rem;">Im Roundtrip-Preis bereits enthalten.</div>
+                <div style="font-size:0.78rem;color:#94a3b8;padding:0.2rem 0 0.4rem;">${zx({ de:'Im Roundtrip-Preis bereits enthalten.', en:'Already included in the round-trip price.', es:'Ya incluido en el precio de ida y vuelta.', fr:'Déjà inclus dans le prix aller-retour.', nl:'Al inbegrepen in de retourprijs.', it:'Già incluso nel prezzo di andata e ritorno.', pt:'Já incluído no preço de ida e volta.' })}</div>
                 <div class="flight-fallback-row">
                   <a class="flight-book-btn exp-btn" href="${expUrl}" target="_blank" rel="noopener">🔍 Expedia ↗</a>
                   <a class="flight-book-btn aff-aviasales" href="${aviaUrl}" target="_blank" rel="noopener">🔍 Aviasales ↗</a>
@@ -2670,7 +2711,7 @@ function buildResultsHtml(d, id) {
           const googleHotelUrl = zercyUrls.googleHotels(searchDest, hotelCheckin, hotelCheckout);
           const bookingSearchUrl = zercyUrls.bookingHotels(searchDest, hotelCheckin, hotelCheckout);
           const expediaSearchUrl = zercyUrls.expediaHotels(searchDest, hotelCheckin, hotelCheckout);
-          const sectionTitle = hotelName ? `🏨 ${hotelName}` : `🏨 Hotels in ${cleanDest}`;
+          const sectionTitle = hotelName ? `🏨 ${hotelName}` : `🏨 ${zx({ de:'Hotels in', en:'Hotels in', es:'Hoteles en', fr:'Hôtels à', nl:'Hotels in', it:'Hotel a', pt:'Hotéis em' })} ${cleanDest}`;
           const officialBtn = hotelName ? `<a class="hotel-btn" style="background:#111827;color:#fff;" href="https://www.google.com/search?q=${encodeURIComponent(hotelName + ' official website')}" target="_blank" rel="noopener">ℹ️ About this hotel</a>` : '';
           return `<div class="ap-section purple">
             <div class="ap-section-header">${sectionTitle} <span class="hotel-price-from"></span></div>
@@ -2685,7 +2726,9 @@ function buildResultsHtml(d, id) {
         ${!isReturn ? (() => {
           const tourCity = d.hotel?.destination || a.city || '';
           const tiqetsUrl = zercyUrls.tiqetsTickets(tourCity);
-          const tourLabel = tourCity ? `🎟 Touren & Tickets in ${tourCity}` : '🎟 Touren & Tickets';
+          const tourWord = zx({ de:'Touren & Tickets', en:'Tours & tickets', es:'Tours y entradas', fr:'Visites et billets', nl:'Tours & tickets', it:'Tour e biglietti', pt:'Tours e bilhetes' });
+          const inWord = zx({ de:'in', en:'in', es:'en', fr:'à', nl:'in', it:'a', pt:'em' });
+          const tourLabel = tourCity ? `🎟 ${tourWord} ${inWord} ${tourCity}` : `🎟 ${tourWord}`;
           return `<div class="ap-section purple">
             <div class="ap-section-header">${tourLabel}</div>
             <div class="ap-section-body" style="display:flex;gap:0.5rem;flex-wrap:wrap;">
@@ -2700,7 +2743,9 @@ function buildResultsHtml(d, id) {
           const carDropoff = d.car_rental?.dropoff_date || hotelCheckout;
           const expUrl = zercyUrls.expediaCars(carCity, carPickup, carDropoff);
           const dcCarBtn = zercyUrls.discoverCars(carCity);
-          const carLabel = d.car_rental_needed ? `🚗 Mietwagen in ${carCity}` : `🚗 Mietwagen ab ${carCity}`;
+          const carLabel = d.car_rental_needed
+            ? `🚗 ${zx({ de:'Mietwagen in', en:'Car rental in', es:'Alquiler de coche en', fr:'Location de voiture à', nl:'Huurauto in', it:'Noleggio auto a', pt:'Aluguer de carro em' })} ${carCity}`
+            : `🚗 ${zx({ de:'Mietwagen ab', en:'Car rental from', es:'Alquiler de coche desde', fr:'Location de voiture depuis', nl:'Huurauto vanaf', it:'Noleggio auto da', pt:'Aluguer de carro a partir de' })} ${carCity}`;
           return `<div class="ap-section orange">
             <div class="ap-section-header">${carLabel}</div>
             <div class="ap-section-body" style="display:flex;gap:0.5rem;flex-wrap:wrap;">
@@ -2712,7 +2757,9 @@ function buildResultsHtml(d, id) {
         })() : ''}
         ${!isReturn ? (() => {
           const transferCity = d.car_rental?.pickup_city || d.hotel?.destination || a.city || '';
-          const transferLabel = transferCity ? `🚕 Flughafentransfer in ${transferCity}` : '🚕 Flughafentransfer';
+          const transferWord = zx({ de:'Flughafentransfer', en:'Airport transfer', es:'Traslado al aeropuerto', fr:'Transfert aéroport', nl:'Luchthaventransfer', it:'Transfer aeroportuale', pt:'Transfer do aeroporto' });
+          const transferIn = zx({ de:'in', en:'in', es:'en', fr:'à', nl:'in', it:'a', pt:'em' });
+          const transferLabel = transferCity ? `🚕 ${transferWord} ${transferIn} ${transferCity}` : `🚕 ${transferWord}`;
           return `<div class="ap-section orange">
             <div class="ap-section-header">${transferLabel}</div>
             <div class="ap-section-body" style="display:flex;gap:0.5rem;flex-wrap:wrap;">
@@ -2764,7 +2811,7 @@ function buildResultsHtml(d, id) {
   const fmtShort = s => { if (!s) return ''; const dt = new Date(s + 'T00:00:00'); return dt.toLocaleDateString(zercyLang === 'de' ? 'de-DE' : zercyLang === 'fr' ? 'fr-FR' : zercyLang === 'es' ? 'es-ES' : 'en-US', { day: 'numeric', month: 'short' }); };
   const destDisplay = destCodes.length === 1 ? destCodes[0] : destCodes.join('/');
   const dateRange = outDateRaw ? `${fmtShort(outDateRaw)}${retDateRaw ? ' → ' + fmtShort(retDateRaw) : ''}` : '';
-  const priceHtml = cheapestOut ? `<span class="tsb-dot">·</span><span class="tsb-price">${t(zercyLang, 'from') || 'ab'} €${cheapestOut}</span>` : '';
+  const priceHtml = cheapestOut ? `<span class="tsb-dot">·</span><span class="tsb-price">${zx({ de:'Ab', en:'From', es:'Desde', fr:'Dès', nl:'Vanaf', it:'Da', pt:'Desde' })} €${cheapestOut}</span>` : '';
   const isOpenJaw = retCodes.length > 0 && !retCodes.every(c => destCodes.includes(c));
   const ojSub = isOpenJaw ? `<div class="tsb-sub">Open-Jaw: ${originCode}→${destCodes[0] || ''}${retCodes[0] ? ', ' + retCodes[0] + '→' + originCode : ''}</div>` : '';
 
